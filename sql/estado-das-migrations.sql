@@ -12,7 +12,8 @@ FROM (VALUES
     (9, '20261224140444-superseries.sql', N'20261224140444_AddSupersets'),
     (10, '20261224151036-remover-lembretes.sql', N'20261224151036_RemoveReminders'),
     (11, '20261224151056-remover-dono-das-listas.sql', N'20261224151056_RemoveListOwner'),
-    (12, '20261224152714-notas-por-rotina.sql', N'20261224152714_AddRoutineExerciseNotes')
+    (12, '20261224152714-notas-por-rotina.sql', N'20261224152714_AddRoutineExerciseNotes'),
+    (13, '20261224170705-indice-series-e-regras.sql', N'20261224170705_AddSetIndexColumnsAndEnumChecks')
 ) AS m (Ordem, Script, MigrationId)
 LEFT JOIN [__EFMigrationsHistory] AS h ON h.MigrationId = m.MigrationId
 ORDER BY m.Ordem;
