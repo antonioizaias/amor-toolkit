@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/sql/conferir-treinos-salvos.sql" value="b7ae1fb1-a526-46cf-abaf-3ff61e9a2148" />
+    <file url="file://$PROJECT_DIR$/sql/estado-das-migrations.sql" value="b7ae1fb1-a526-46cf-abaf-3ff61e9a2148" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261224045317-catalogo-exercicios.sql" value="b7ae1fb1-a526-46cf-abaf-3ff61e9a2148" />
+  </component>
+</project>
