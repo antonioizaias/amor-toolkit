@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/privado/treinos/importar-treinos.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
     <file url="file://$PROJECT_DIR$/sql/conferir-treinos-salvos.sql" value="b7ae1fb1-a526-46cf-abaf-3ff61e9a2148" />
-    <file url="file://$PROJECT_DIR$/sql/estado-das-migrations.sql" value="b7ae1fb1-a526-46cf-abaf-3ff61e9a2148" />
-    <file url="file://$PROJECT_DIR$/sql/migrations/20261224045317-catalogo-exercicios.sql" value="b7ae1fb1-a526-46cf-abaf-3ff61e9a2148" />
+    <file url="file://$PROJECT_DIR$/sql/estado-das-migrations.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261223193202-notas-exercicios.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261223233842-tipos-serie.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261224000448-acesso-e-auditoria.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261224040349-pico-contracao.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261224041835-dieta-quantidades.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261224045317-catalogo-exercicios.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
   </component>
 </project>
