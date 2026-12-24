@@ -1,14 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/privado/treinos/corrigir-treinos-gerlane.sql" dialect="AZURE" />
     <file url="file://$PROJECT_DIR$/privado/treinos/importar-treinos.sql" dialect="AZURE" />
+    <file url="file://$PROJECT_DIR$/privado/treinos/notas-hevy-antonio.sql" dialect="AZURE" />
     <file url="file://$PROJECT_DIR$/sql/conferir-treinos-salvos.sql" dialect="TSQL" />
-    <file url="file://$PROJECT_DIR$/sql/estado-das-migrations.sql" dialect="AZURE" />
+    <file url="file://$PROJECT_DIR$/sql/dados/copiar-notas-para-rotinas.sql" dialect="AZURE" />
+    <file url="file://$PROJECT_DIR$/sql/estado-das-migrations.sql" dialect="TSQL" />
     <file url="file://$PROJECT_DIR$/sql/migrations/20261223193202-notas-exercicios.sql" dialect="AZURE" />
     <file url="file://$PROJECT_DIR$/sql/migrations/20261223233842-tipos-serie.sql" dialect="AZURE" />
     <file url="file://$PROJECT_DIR$/sql/migrations/20261224000448-acesso-e-auditoria.sql" dialect="AZURE" />
     <file url="file://$PROJECT_DIR$/sql/migrations/20261224040349-pico-contracao.sql" dialect="AZURE" />
     <file url="file://$PROJECT_DIR$/sql/migrations/20261224041835-dieta-quantidades.sql" dialect="AZURE" />
     <file url="file://$PROJECT_DIR$/sql/migrations/20261224045317-catalogo-exercicios.sql" dialect="AZURE" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261224140444-superseries.sql" dialect="AZURE" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261224151036-remover-lembretes.sql" dialect="AZURE" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261224151056-remover-dono-das-listas.sql" dialect="AZURE" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261224152714-notas-por-rotina.sql" dialect="AZURE" />
   </component>
 </project>
