@@ -1,0 +1,6973 @@
+{
+  "total": 502,
+  "labels": {
+    "muscle_groups": {
+      "chest": "Peitoral",
+      "back": "Costas",
+      "traps": "Trapézio",
+      "lower_back": "Lombar",
+      "front_delts": "Deltoide anterior",
+      "side_delts": "Deltoide lateral",
+      "rear_delts": "Deltoide posterior",
+      "rotator_cuff": "Manguito rotador",
+      "biceps": "Bíceps",
+      "triceps": "Tríceps",
+      "forearms": "Antebraços",
+      "abdominals": "Abdômen",
+      "hip_flexors": "Flexores do quadril",
+      "glutes": "Glúteos",
+      "quadriceps": "Quadríceps",
+      "hamstrings": "Posteriores da coxa",
+      "adductors": "Adutores",
+      "calves": "Panturrilhas",
+      "tibialis": "Tibial anterior",
+      "cardio": "Cardio"
+    },
+    "equipment": {
+      "barbell": "Barra",
+      "dumbbell": "Halteres",
+      "machine": "Máquina",
+      "cable": "Polia",
+      "bodyweight": "Peso corporal",
+      "kettlebell": "Kettlebell",
+      "smith_machine": "Smith",
+      "plate": "Anilha",
+      "other": "Outro"
+    },
+    "type": {
+      "weight_reps": "Peso e repetições",
+      "reps_only": "Somente repetições",
+      "duration": "Duração",
+      "distance_duration": "Distância e duração",
+      "short_distance_weight": "Distância curta com carga",
+      "bodyweight_weighted": "Peso corporal com carga extra",
+      "bodyweight_assisted": "Peso corporal assistido",
+      "floors_duration": "Andares e duração"
+    },
+    "mechanic": {
+      "compound": "Composto",
+      "isolation": "Isolamento"
+    },
+    "movement": {
+      "push": "Empurrar",
+      "pull": "Puxar"
+    }
+  },
+  "exercise_templates": [
+    {
+      "id": 1,
+      "title": "Rosca 21 (Halteres)",
+      "title_en": "21s Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "21s-curl"
+    },
+    {
+      "id": 2,
+      "title": "Abdominal no AB Coaster (Máquina)",
+      "title_en": "AB Coaster Crunch",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "ab-coaster-crunch"
+    },
+    {
+      "id": 3,
+      "title": "Roda Abdominal",
+      "title_en": "Ab Wheel Rollout",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "other",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "ab-wheel-rollout"
+    },
+    {
+      "id": 4,
+      "title": "Air Bike",
+      "title_en": "Air Bike",
+      "type": "duration",
+      "primary_muscle_group": "cardio",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "air-bike"
+    },
+    {
+      "id": 5,
+      "title": "Barra Fixa Arqueiro",
+      "title_en": "Archer Pull-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "archer-pull-up"
+    },
+    {
+      "id": 6,
+      "title": "Flexão Arqueiro",
+      "title_en": "Archer Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "archer-push-up"
+    },
+    {
+      "id": 7,
+      "title": "Desenvolvimento Arnold (Halteres)",
+      "title_en": "Arnold Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "arnold-press"
+    },
+    {
+      "id": 8,
+      "title": "Paralelas Assistidas (Máquina)",
+      "title_en": "Assisted Dip",
+      "type": "bodyweight_assisted",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "assisted-dip"
+    },
+    {
+      "id": 9,
+      "title": "Barra Fixa Assistida (Graviton)",
+      "title_en": "Assisted Pull-Up",
+      "type": "bodyweight_assisted",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "assisted-pull-up"
+    },
+    {
+      "id": 10,
+      "title": "Levantamento Terra Romeno B-Stance (Barra)",
+      "title_en": "Barbell B-Stance Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-b-stance-romanian-deadlift"
+    },
+    {
+      "id": 11,
+      "title": "Supino Reto (Barra)",
+      "title_en": "Barbell Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-bench-press"
+    },
+    {
+      "id": 12,
+      "title": "Remada Curvada (Barra)",
+      "title_en": "Barbell Bent Over Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-bent-over-row"
+    },
+    {
+      "id": 13,
+      "title": "Rosca Direta (Barra)",
+      "title_en": "Barbell Biceps Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "barbell-biceps-curl"
+    },
+    {
+      "id": 14,
+      "title": "Agachamento Búlgaro (Barra)",
+      "title_en": "Barbell Bulgarian Split Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-bulgarian-split-squat"
+    },
+    {
+      "id": 15,
+      "title": "Afundo Cruzado (Barra)",
+      "title_en": "Barbell Curtsy Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-curtsy-lunge"
+    },
+    {
+      "id": 16,
+      "title": "Levantamento Terra (Barra)",
+      "title_en": "Barbell Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "lower_back",
+        "traps",
+        "quadriceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-deadlift"
+    },
+    {
+      "id": 17,
+      "title": "Supino Declinado (Barra)",
+      "title_en": "Barbell Decline Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-decline-bench-press"
+    },
+    {
+      "id": 18,
+      "title": "Rosca Drag (Barra)",
+      "title_en": "Barbell Drag Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "barbell-drag-curl"
+    },
+    {
+      "id": 19,
+      "title": "Supino no Chão (Barra)",
+      "title_en": "Barbell Floor Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-floor-press"
+    },
+    {
+      "id": 20,
+      "title": "Elevação Frontal (Barra)",
+      "title_en": "Barbell Front Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "barbell-front-raise"
+    },
+    {
+      "id": 21,
+      "title": "Ponte de Glúteo (Barra)",
+      "title_en": "Barbell Glute Bridge",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "barbell-glute-bridge"
+    },
+    {
+      "id": 22,
+      "title": "Bom Dia (Barra)",
+      "title_en": "Barbell Good Morning",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-good-morning"
+    },
+    {
+      "id": 23,
+      "title": "Agachamento Hack (Barra)",
+      "title_en": "Barbell Hack Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-hack-squat"
+    },
+    {
+      "id": 24,
+      "title": "Elevação Pélvica (Barra)",
+      "title_en": "Barbell Hip Thrust",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "barbell-hip-thrust"
+    },
+    {
+      "id": 25,
+      "title": "Supino Inclinado (Barra)",
+      "title_en": "Barbell Incline Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-incline-bench-press"
+    },
+    {
+      "id": 26,
+      "title": "JM Press (Barra)",
+      "title_en": "Barbell JM Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-jm-press"
+    },
+    {
+      "id": 27,
+      "title": "Agachamento com Salto (Barra)",
+      "title_en": "Barbell Jump Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "calves"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-jump-squat"
+    },
+    {
+      "id": 28,
+      "title": "Afundo Lateral (Barra)",
+      "title_en": "Barbell Lateral Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-lateral-lunge"
+    },
+    {
+      "id": 29,
+      "title": "Afundo (Barra)",
+      "title_en": "Barbell Lunges",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-lunges"
+    },
+    {
+      "id": 30,
+      "title": "Agachamento Overhead (Barra)",
+      "title_en": "Barbell Overhead Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "front_delts",
+        "lower_back",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-overhead-squat"
+    },
+    {
+      "id": 31,
+      "title": "Tríceps Francês em Pé (Barra)",
+      "title_en": "Barbell Overhead Triceps Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "barbell-overhead-triceps-extension"
+    },
+    {
+      "id": 32,
+      "title": "Rosca Scott (Barra)",
+      "title_en": "Barbell Preacher Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "barbell-preacher-curl"
+    },
+    {
+      "id": 33,
+      "title": "Pullover (Barra)",
+      "title_en": "Barbell Pullover",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "chest",
+        "triceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-pullover"
+    },
+    {
+      "id": 34,
+      "title": "Push Press (Barra)",
+      "title_en": "Barbell Push Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "quadriceps",
+        "glutes",
+        "side_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-push-press"
+    },
+    {
+      "id": 35,
+      "title": "Remada para Deltoide Posterior (Barra)",
+      "title_en": "Barbell Rear Delt Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [
+        "biceps",
+        "traps",
+        "back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-rear-delt-row"
+    },
+    {
+      "id": 36,
+      "title": "Rosca Inversa (Barra)",
+      "title_en": "Barbell Reverse Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-reverse-curl"
+    },
+    {
+      "id": 37,
+      "title": "Afundo Reverso (Barra)",
+      "title_en": "Barbell Reverse Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-reverse-lunge"
+    },
+    {
+      "id": 38,
+      "title": "Rosca de Punho Inversa (Barra)",
+      "title_en": "Barbell Reverse Wrist Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "barbell-reverse-wrist-curl"
+    },
+    {
+      "id": 39,
+      "title": "Abdominal Rollout (Barra)",
+      "title_en": "Barbell Rollout",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "barbell-rollout"
+    },
+    {
+      "id": 40,
+      "title": "Levantamento Terra Romeno (Barra)",
+      "title_en": "Barbell Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-romanian-deadlift"
+    },
+    {
+      "id": 41,
+      "title": "Remada Seal (Barra)",
+      "title_en": "Barbell Seal Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-seal-row"
+    },
+    {
+      "id": 42,
+      "title": "Panturrilha Sentado (Barra)",
+      "title_en": "Barbell Seated Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "barbell-seated-calf-raise"
+    },
+    {
+      "id": 43,
+      "title": "Encolhimento (Barra)",
+      "title_en": "Barbell Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "barbell-shrugs"
+    },
+    {
+      "id": 44,
+      "title": "Levantamento Terra Romeno Unilateral (Barra)",
+      "title_en": "Barbell Single Leg Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-single-leg-romanian-deadlift"
+    },
+    {
+      "id": 45,
+      "title": "Tríceps Testa (Barra)",
+      "title_en": "Barbell Skull Crushers",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "barbell-skull-crushers"
+    },
+    {
+      "id": 46,
+      "title": "Afundo Estacionário (Barra)",
+      "title_en": "Barbell Split Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-split-squat"
+    },
+    {
+      "id": 47,
+      "title": "Agachamento Livre (Barra)",
+      "title_en": "Barbell Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-squat"
+    },
+    {
+      "id": 48,
+      "title": "Panturrilha em Pé (Barra)",
+      "title_en": "Barbell Standing Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "barbell-standing-calf-raise"
+    },
+    {
+      "id": 49,
+      "title": "Subida no Banco (Barra)",
+      "title_en": "Barbell Step Ups",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "quadriceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-step-ups"
+    },
+    {
+      "id": 50,
+      "title": "Stiff (Barra)",
+      "title_en": "Barbell Stiff Leg Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-stiff-leg-deadlift"
+    },
+    {
+      "id": 51,
+      "title": "Levantamento Terra Sumô (Barra)",
+      "title_en": "Barbell Sumo Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "quadriceps",
+        "adductors",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-sumo-deadlift"
+    },
+    {
+      "id": 52,
+      "title": "Agachamento Sumô (Barra)",
+      "title_en": "Barbell Sumo Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-sumo-squat"
+    },
+    {
+      "id": 53,
+      "title": "Thruster (Barra)",
+      "title_en": "Barbell Thruster",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "front_delts",
+        "triceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-thruster"
+    },
+    {
+      "id": 54,
+      "title": "Remada Alta (Barra)",
+      "title_en": "Barbell Upright Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [
+        "traps",
+        "biceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "barbell-upright-row"
+    },
+    {
+      "id": 55,
+      "title": "Passada (Barra)",
+      "title_en": "Barbell Walking Lunges",
+      "type": "short_distance_weight",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-walking-lunges"
+    },
+    {
+      "id": 56,
+      "title": "Rosca de Punho Sentado (Barra)",
+      "title_en": "Barbell Wrist Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "barbell-wrist-curl"
+    },
+    {
+      "id": 57,
+      "title": "Z Press (Barra)",
+      "title_en": "Barbell Z Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "abdominals",
+        "side_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "barbell-z-press"
+    },
+    {
+      "id": 58,
+      "title": "Corda Naval",
+      "title_en": "Battle Ropes",
+      "type": "duration",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "abdominals",
+        "forearms"
+      ],
+      "equipment": "other",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "battle-ropes"
+    },
+    {
+      "id": 59,
+      "title": "Rosca Bayesiana (Polia)",
+      "title_en": "Bayesian Cable Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "bayesian-cable-curl"
+    },
+    {
+      "id": 60,
+      "title": "Caminhada do Urso",
+      "title_en": "Bear Crawl",
+      "type": "distance_duration",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "quadriceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "bear-crawl"
+    },
+    {
+      "id": 61,
+      "title": "Encolhimento por Trás do Corpo (Barra)",
+      "title_en": "Behind Back Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "behind-back-shrugs"
+    },
+    {
+      "id": 62,
+      "title": "Rosca de Punho por Trás do Corpo (Barra)",
+      "title_en": "Behind Back Wrist Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "behind-back-wrist-curl"
+    },
+    {
+      "id": 63,
+      "title": "Puxada por Trás da Nuca (Polia)",
+      "title_en": "Behind Neck Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "behind-neck-lat-pulldown"
+    },
+    {
+      "id": 64,
+      "title": "Desenvolvimento por Trás da Nuca (Barra)",
+      "title_en": "Behind Neck Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "behind-neck-press"
+    },
+    {
+      "id": 65,
+      "title": "Agachamento com Cinto (Máquina)",
+      "title_en": "Belt Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "belt-squat"
+    },
+    {
+      "id": 66,
+      "title": "Tríceps Banco",
+      "title_en": "Bench Dip",
+      "type": "reps_only",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "bench-dip"
+    },
+    {
+      "id": 67,
+      "title": "Abdominal Bicicleta",
+      "title_en": "Bicycle Crunch",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "bicycle-crunch"
+    },
+    {
+      "id": 68,
+      "title": "Perdigueiro (Bird Dog)",
+      "title_en": "Bird Dog",
+      "type": "reps_only",
+      "primary_muscle_group": "lower_back",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "bird-dog"
+    },
+    {
+      "id": 69,
+      "title": "Levantamento Terra sobre Blocos (Barra)",
+      "title_en": "Block Pull",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "traps",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "block-pull"
+    },
+    {
+      "id": 70,
+      "title": "Agachamento Búlgaro (Peso Corporal)",
+      "title_en": "Bodyweight Bulgarian Split Squat",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "bodyweight-bulgarian-split-squat"
+    },
+    {
+      "id": 71,
+      "title": "Agachamento Cossaco (Peso Corporal)",
+      "title_en": "Bodyweight Cossack Squat",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "bodyweight-cossack-squat"
+    },
+    {
+      "id": 72,
+      "title": "Panturrilha Burrinho (Peso Corporal)",
+      "title_en": "Bodyweight Donkey Calf Raise",
+      "type": "reps_only",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "bodyweight-donkey-calf-raise"
+    },
+    {
+      "id": 73,
+      "title": "Ponte de Glúteo (Peso Corporal)",
+      "title_en": "Bodyweight Glute Bridge",
+      "type": "reps_only",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "bodyweight-glute-bridge"
+    },
+    {
+      "id": 74,
+      "title": "Remada Invertida (Peso Corporal)",
+      "title_en": "Bodyweight Inverted Row",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "bodyweight-inverted-row"
+    },
+    {
+      "id": 75,
+      "title": "Agachamento com Salto (Peso Corporal)",
+      "title_en": "Bodyweight Jump Squat",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "calves"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "bodyweight-jump-squat"
+    },
+    {
+      "id": 76,
+      "title": "Afundo Reverso (Peso Corporal)",
+      "title_en": "Bodyweight Reverse Lunge",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "bodyweight-reverse-lunge"
+    },
+    {
+      "id": 77,
+      "title": "Agachamento (Peso Corporal)",
+      "title_en": "Bodyweight Squat",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "bodyweight-squat"
+    },
+    {
+      "id": 78,
+      "title": "Extensão de Tríceps no Solo (Peso Corporal)",
+      "title_en": "Bodyweight Triceps Extension",
+      "type": "reps_only",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "bodyweight-triceps-extension"
+    },
+    {
+      "id": 79,
+      "title": "Passada (Peso Corporal)",
+      "title_en": "Bodyweight Walking Lunges",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "bodyweight-walking-lunges"
+    },
+    {
+      "id": 80,
+      "title": "Salto na Caixa",
+      "title_en": "Box Jump",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "calves",
+        "glutes"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "box-jump"
+    },
+    {
+      "id": 81,
+      "title": "Agachamento na Caixa (Barra)",
+      "title_en": "Box Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "box-squat"
+    },
+    {
+      "id": 82,
+      "title": "Burpee",
+      "title_en": "Burpee",
+      "type": "reps_only",
+      "primary_muscle_group": "cardio",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "burpee"
+    },
+    {
+      "id": 83,
+      "title": "Rosca Direta (Polia)",
+      "title_en": "Cable Biceps Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-biceps-curl"
+    },
+    {
+      "id": 84,
+      "title": "Crucifixo em Pé (Polia)",
+      "title_en": "Cable Chest Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "cable-chest-fly"
+    },
+    {
+      "id": 85,
+      "title": "Rosca Concentrada (Polia)",
+      "title_en": "Cable Concentration Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-concentration-curl"
+    },
+    {
+      "id": 86,
+      "title": "Rosca Martelo Cruzada (Polia)",
+      "title_en": "Cable Cross-Body Hammer Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [
+        "forearms"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-cross-body-hammer-curl"
+    },
+    {
+      "id": 87,
+      "title": "Supino Declinado (Polia)",
+      "title_en": "Cable Decline Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "cable-decline-press"
+    },
+    {
+      "id": 88,
+      "title": "Rosca Drag (Polia)",
+      "title_en": "Cable Drag Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-drag-curl"
+    },
+    {
+      "id": 89,
+      "title": "Rotação Externa de Ombro (Polia)",
+      "title_en": "Cable External Rotation",
+      "type": "weight_reps",
+      "primary_muscle_group": "rotator_cuff",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "cable-external-rotation"
+    },
+    {
+      "id": 90,
+      "title": "Rosca Direta com Barra W (Polia)",
+      "title_en": "Cable EZ Bar Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-ez-bar-curl"
+    },
+    {
+      "id": 91,
+      "title": "Elevação Frontal (Polia)",
+      "title_en": "Cable Front Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "cable-front-raise"
+    },
+    {
+      "id": 92,
+      "title": "Glúteo Coice em Pé (Polia)",
+      "title_en": "Cable Glute Kickback",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-glute-kickback"
+    },
+    {
+      "id": 93,
+      "title": "Rosca Martelo (Polia)",
+      "title_en": "Cable Hammer Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [
+        "forearms"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-hammer-curl"
+    },
+    {
+      "id": 94,
+      "title": "Abdução de Quadril (Polia)",
+      "title_en": "Cable Hip Abduction",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-hip-abduction"
+    },
+    {
+      "id": 95,
+      "title": "Adução de Quadril (Polia)",
+      "title_en": "Cable Hip Adduction",
+      "type": "weight_reps",
+      "primary_muscle_group": "adductors",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-hip-adduction"
+    },
+    {
+      "id": 96,
+      "title": "Supino Inclinado (Polia)",
+      "title_en": "Cable Incline Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "cable-incline-bench-press"
+    },
+    {
+      "id": 97,
+      "title": "Crucifixo Inclinado (Polia)",
+      "title_en": "Cable Incline Chest Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "cable-incline-chest-fly"
+    },
+    {
+      "id": 98,
+      "title": "Rosca Inclinada (Polia)",
+      "title_en": "Cable Incline Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-incline-curl"
+    },
+    {
+      "id": 99,
+      "title": "Rotação Interna de Ombro (Polia)",
+      "title_en": "Cable Internal Rotation",
+      "type": "weight_reps",
+      "primary_muscle_group": "rotator_cuff",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "cable-internal-rotation"
+    },
+    {
+      "id": 100,
+      "title": "Puxada Frontal (Polia)",
+      "title_en": "Cable Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-lat-pulldown"
+    },
+    {
+      "id": 101,
+      "title": "Elevação Lateral (Polia)",
+      "title_en": "Cable Lateral Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "cable-lateral-raise"
+    },
+    {
+      "id": 102,
+      "title": "Tríceps Francês (Polia)",
+      "title_en": "Cable Overhead Triceps Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "cable-overhead-triceps-extension"
+    },
+    {
+      "id": 103,
+      "title": "Rosca Scott (Polia)",
+      "title_en": "Cable Preacher Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-preacher-curl"
+    },
+    {
+      "id": 104,
+      "title": "Pullover no Banco (Polia)",
+      "title_en": "Cable Pullover",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "triceps",
+        "chest"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-pullover"
+    },
+    {
+      "id": 105,
+      "title": "Abdominal Reverso (Polia)",
+      "title_en": "Cable Reverse Crunch",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "cable-reverse-crunch"
+    },
+    {
+      "id": 106,
+      "title": "Rosca Inversa (Polia)",
+      "title_en": "Cable Reverse Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-reverse-curl"
+    },
+    {
+      "id": 107,
+      "title": "Puxada Frontal Supinada (Polia)",
+      "title_en": "Cable Reverse Grip Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-reverse-grip-pulldown"
+    },
+    {
+      "id": 108,
+      "title": "Afundo Reverso (Polia)",
+      "title_en": "Cable Reverse Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "cable-reverse-lunge"
+    },
+    {
+      "id": 109,
+      "title": "Rosca de Punho Inversa (Polia)",
+      "title_en": "Cable Reverse Wrist Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-reverse-wrist-curl"
+    },
+    {
+      "id": 110,
+      "title": "Levantamento Terra Romeno (Polia)",
+      "title_en": "Cable Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-romanian-deadlift"
+    },
+    {
+      "id": 111,
+      "title": "Remada para Deltoide Posterior com Corda (Polia)",
+      "title_en": "Cable Rope Rear Delt Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [
+        "biceps",
+        "traps",
+        "back"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-rope-rear-delt-row"
+    },
+    {
+      "id": 112,
+      "title": "Supino Sentado (Polia)",
+      "title_en": "Cable Seated Chest Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "cable-seated-chest-press"
+    },
+    {
+      "id": 113,
+      "title": "Desenvolvimento em Pé (Polia)",
+      "title_en": "Cable Shoulder Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "cable-shoulder-press"
+    },
+    {
+      "id": 114,
+      "title": "Encolhimento (Polia)",
+      "title_en": "Cable Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-shrugs"
+    },
+    {
+      "id": 115,
+      "title": "Afundo Estacionário (Polia)",
+      "title_en": "Cable Split Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "cable-split-squat"
+    },
+    {
+      "id": 116,
+      "title": "Agachamento (Polia)",
+      "title_en": "Cable Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "cable-squat"
+    },
+    {
+      "id": 117,
+      "title": "Supino em Pé (Polia)",
+      "title_en": "Cable Standing Chest Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "cable-standing-chest-press"
+    },
+    {
+      "id": 118,
+      "title": "Flexora em Pé (Polia)",
+      "title_en": "Cable Standing Leg Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-standing-leg-curl"
+    },
+    {
+      "id": 119,
+      "title": "Flexão Lateral de Tronco (Polia)",
+      "title_en": "Cable Standing Side Bend",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "cable-standing-side-bend"
+    },
+    {
+      "id": 120,
+      "title": "Tríceps Coice (Polia)",
+      "title_en": "Cable Triceps Kickback",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "cable-triceps-kickback"
+    },
+    {
+      "id": 121,
+      "title": "Rotação de Tronco (Polia)",
+      "title_en": "Cable Twist",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "cable-twist"
+    },
+    {
+      "id": 122,
+      "title": "Remada Alta (Polia)",
+      "title_en": "Cable Upright Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [
+        "traps",
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-upright-row"
+    },
+    {
+      "id": 123,
+      "title": "Tríceps Pulley (Barra V)",
+      "title_en": "Cable V-Bar Pushdown",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "cable-v-bar-pushdown"
+    },
+    {
+      "id": 124,
+      "title": "Puxada Frontal Pegada Aberta (Polia)",
+      "title_en": "Cable Wide Grip Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cable-wide-grip-lat-pulldown"
+    },
+    {
+      "id": 125,
+      "title": "Rosca de Punho Sentado (Polia)",
+      "title_en": "Cable Wrist Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "cable-wrist-curl"
+    },
+    {
+      "id": 126,
+      "title": "Encolhimento (Máquina de Panturrilha)",
+      "title_en": "Calf Machine Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "calf-machine-shrugs"
+    },
+    {
+      "id": 127,
+      "title": "Extensão de Panturrilha (Máquina)",
+      "title_en": "Calf Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "calf-press"
+    },
+    {
+      "id": 128,
+      "title": "Elevação de Pernas nas Paralelas",
+      "title_en": "Captain's Chair Leg Raise",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "captains-chair-leg-raise"
+    },
+    {
+      "id": 129,
+      "title": "Alongamento Gato-Vaca",
+      "title_en": "Cat Cow Stretch",
+      "type": "reps_only",
+      "primary_muscle_group": "lower_back",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "cat-cow-stretch"
+    },
+    {
+      "id": 130,
+      "title": "Supino (Máquina)",
+      "title_en": "Chest Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "chest-press"
+    },
+    {
+      "id": 131,
+      "title": "Puxada com Apoio de Peito (Máquina)",
+      "title_en": "Chest-Supported Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "chest-supported-lat-pulldown"
+    },
+    {
+      "id": 132,
+      "title": "Elevação Lateral Apoiada no Banco (Halteres)",
+      "title_en": "Chest-Supported Lateral Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "chest-supported-lateral-raise"
+    },
+    {
+      "id": 133,
+      "title": "Remada Cavalinho Apoiada (Máquina)",
+      "title_en": "Chest Supported T-Bar Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "chest-supported-t-bar-row"
+    },
+    {
+      "id": 134,
+      "title": "Barra Fixa Supinada",
+      "title_en": "Chin-Ups",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "chin-ups"
+    },
+    {
+      "id": 135,
+      "title": "Flexão com Palma",
+      "title_en": "Clapping Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "clapping-push-up"
+    },
+    {
+      "id": 136,
+      "title": "Arremesso (Clean and Jerk)",
+      "title_en": "Clean and Jerk",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "quadriceps",
+        "front_delts",
+        "traps",
+        "hamstrings"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "clean-and-jerk"
+    },
+    {
+      "id": 137,
+      "title": "Clean and Press (Kettlebell)",
+      "title_en": "Clean and Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "quadriceps",
+        "traps",
+        "triceps"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "clean-and-press"
+    },
+    {
+      "id": 138,
+      "title": "Supino Pegada Fechada (Barra)",
+      "title_en": "Close Grip Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "close-grip-bench-press"
+    },
+    {
+      "id": 139,
+      "title": "Puxada Frontal Pegada Fechada (Máquina)",
+      "title_en": "Close Grip Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "close-grip-lat-pulldown"
+    },
+    {
+      "id": 140,
+      "title": "Barra Fixa Commando",
+      "title_en": "Commando Pull-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "forearms"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "commando-pull-up"
+    },
+    {
+      "id": 141,
+      "title": "Rosca Concentrada (Halter)",
+      "title_en": "Concentration Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "concentration-curl"
+    },
+    {
+      "id": 142,
+      "title": "Prancha Copenhagen",
+      "title_en": "Copenhagen Plank",
+      "type": "duration",
+      "primary_muscle_group": "adductors",
+      "secondary_muscle_groups": [
+        "abdominals"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "copenhagen-plank"
+    },
+    {
+      "id": 143,
+      "title": "Rosca Martelo Cruzada (Halteres)",
+      "title_en": "Cross Body Hammer Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [
+        "forearms"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "cross-body-hammer-curl"
+    },
+    {
+      "id": 144,
+      "title": "Crossover (Polia Alta)",
+      "title_en": "Crossover",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "crossover"
+    },
+    {
+      "id": 145,
+      "title": "Abdominal Supra",
+      "title_en": "Crunches",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "crunches"
+    },
+    {
+      "id": 146,
+      "title": "Cuban Press (Halteres)",
+      "title_en": "Cuban Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "rear_delts",
+        "rotator_cuff"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "cuban-press"
+    },
+    {
+      "id": 147,
+      "title": "Inseto Morto (Dead Bug)",
+      "title_en": "Dead Bug",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "dead-bug"
+    },
+    {
+      "id": 148,
+      "title": "Suspensão na Barra Fixa",
+      "title_en": "Dead Hang",
+      "type": "duration",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "dead-hang"
+    },
+    {
+      "id": 149,
+      "title": "Supino Declinado (Máquina)",
+      "title_en": "Decline Chest Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "decline-chest-press"
+    },
+    {
+      "id": 150,
+      "title": "Abdominal Declinado",
+      "title_en": "Decline Crunches",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "decline-crunches"
+    },
+    {
+      "id": 151,
+      "title": "Crucifixo Declinado (Halteres)",
+      "title_en": "Decline Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "decline-fly"
+    },
+    {
+      "id": 152,
+      "title": "Flexão Declinada",
+      "title_en": "Decline Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "decline-push-up"
+    },
+    {
+      "id": 153,
+      "title": "Abdominal Reverso Declinado",
+      "title_en": "Decline Reverse Crunch",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "decline-reverse-crunch"
+    },
+    {
+      "id": 154,
+      "title": "Levantamento Terra com Déficit (Barra)",
+      "title_en": "Deficit Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "quadriceps",
+        "lower_back",
+        "traps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "deficit-deadlift"
+    },
+    {
+      "id": 155,
+      "title": "Flexão Diamante",
+      "title_en": "Diamond Push-Ups",
+      "type": "reps_only",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "diamond-push-ups"
+    },
+    {
+      "id": 156,
+      "title": "Paralelas (Peito)",
+      "title_en": "Dips (Chest)",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dips-chest"
+    },
+    {
+      "id": 157,
+      "title": "Paralelas Sentado (Máquina)",
+      "title_en": "Dips (Machine)",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dips-machine"
+    },
+    {
+      "id": 158,
+      "title": "Paralelas (Tríceps)",
+      "title_en": "Dips (Triceps)",
+      "type": "reps_only",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dips-triceps"
+    },
+    {
+      "id": 159,
+      "title": "Dragon Flag",
+      "title_en": "Dragon Flag",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "dragon-flag"
+    },
+    {
+      "id": 160,
+      "title": "Levantamento Terra Romeno B-Stance (Halteres)",
+      "title_en": "Dumbbell B-Stance Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-b-stance-romanian-deadlift"
+    },
+    {
+      "id": 161,
+      "title": "Supino Reto (Halteres)",
+      "title_en": "Dumbbell Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-bench-press"
+    },
+    {
+      "id": 162,
+      "title": "Remada Curvada (Halteres)",
+      "title_en": "Dumbbell Bent Over Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-bent-over-row"
+    },
+    {
+      "id": 163,
+      "title": "Rosca Direta (Halteres)",
+      "title_en": "Dumbbell Biceps Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "dumbbell-biceps-curl"
+    },
+    {
+      "id": 164,
+      "title": "Agachamento Búlgaro (Halteres)",
+      "title_en": "Dumbbell Bulgarian Split Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-bulgarian-split-squat"
+    },
+    {
+      "id": 165,
+      "title": "Panturrilha em Pé (Halteres)",
+      "title_en": "Dumbbell Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-calf-raise"
+    },
+    {
+      "id": 166,
+      "title": "Crucifixo Reto (Halteres)",
+      "title_en": "Dumbbell Chest Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-chest-fly"
+    },
+    {
+      "id": 167,
+      "title": "Remada Apoiada no Banco Inclinado (Halteres)",
+      "title_en": "Dumbbell Chest Supported Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-chest-supported-row"
+    },
+    {
+      "id": 168,
+      "title": "Agachamento Cossaco (Halter)",
+      "title_en": "Dumbbell Cossack Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-cossack-squat"
+    },
+    {
+      "id": 169,
+      "title": "Afundo Cruzado (Halteres)",
+      "title_en": "Dumbbell Curtsy Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-curtsy-lunge"
+    },
+    {
+      "id": 170,
+      "title": "Levantamento Terra (Halteres)",
+      "title_en": "Dumbbell Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "lower_back",
+        "traps",
+        "quadriceps"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-deadlift"
+    },
+    {
+      "id": 171,
+      "title": "Supino Declinado (Halteres)",
+      "title_en": "Dumbbell Decline Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-decline-bench-press"
+    },
+    {
+      "id": 172,
+      "title": "Rosca Drag (Halteres)",
+      "title_en": "Dumbbell Drag Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "dumbbell-drag-curl"
+    },
+    {
+      "id": 173,
+      "title": "Caminhada do Fazendeiro (Halteres)",
+      "title_en": "Dumbbell Farmer's Walk",
+      "type": "short_distance_weight",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [
+        "forearms"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-farmers-walk"
+    },
+    {
+      "id": 174,
+      "title": "Supino no Chão (Halteres)",
+      "title_en": "Dumbbell Floor Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-floor-press"
+    },
+    {
+      "id": 175,
+      "title": "Afundo Front Rack (Halteres)",
+      "title_en": "Dumbbell Front Rack Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-front-rack-lunge"
+    },
+    {
+      "id": 176,
+      "title": "Elevação Frontal (Halteres)",
+      "title_en": "Dumbbell Front Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-front-raise"
+    },
+    {
+      "id": 177,
+      "title": "Agachamento Goblet (Halter)",
+      "title_en": "Dumbbell Goblet Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-goblet-squat"
+    },
+    {
+      "id": 178,
+      "title": "Rosca Martelo (Halteres)",
+      "title_en": "Dumbbell Hammer Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [
+        "forearms"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-hammer-curl"
+    },
+    {
+      "id": 179,
+      "title": "Hang Clean (Halteres)",
+      "title_en": "Dumbbell Hang Clean",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "quadriceps",
+        "traps",
+        "lower_back"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "dumbbell-hang-clean"
+    },
+    {
+      "id": 180,
+      "title": "Elevação Pélvica (Halter)",
+      "title_en": "Dumbbell Hip Thrust",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "dumbbell-hip-thrust"
+    },
+    {
+      "id": 181,
+      "title": "Supino Inclinado (Halteres)",
+      "title_en": "Dumbbell Incline Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-incline-bench-press"
+    },
+    {
+      "id": 182,
+      "title": "Crucifixo Inclinado (Halteres)",
+      "title_en": "Dumbbell Incline Chest Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-incline-chest-fly"
+    },
+    {
+      "id": 183,
+      "title": "Afundo Lateral (Halter)",
+      "title_en": "Dumbbell Lateral Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-lateral-lunge"
+    },
+    {
+      "id": 184,
+      "title": "Elevação Lateral (Halteres)",
+      "title_en": "Dumbbell Lateral Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-lateral-raise"
+    },
+    {
+      "id": 185,
+      "title": "Afundo (Halteres)",
+      "title_en": "Dumbbell Lunges",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-lunges"
+    },
+    {
+      "id": 186,
+      "title": "Flexora Deitado (Halter)",
+      "title_en": "Dumbbell Lying Leg Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "dumbbell-lying-leg-curl"
+    },
+    {
+      "id": 187,
+      "title": "Tríceps Francês Unilateral (Halter)",
+      "title_en": "Dumbbell Overhead Triceps Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-overhead-triceps-extension"
+    },
+    {
+      "id": 188,
+      "title": "Rosca Scott (Halter)",
+      "title_en": "Dumbbell Preacher Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "dumbbell-preacher-curl"
+    },
+    {
+      "id": 189,
+      "title": "Pullover (Halter)",
+      "title_en": "Dumbbell Pullover",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "chest",
+        "triceps"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-pullover"
+    },
+    {
+      "id": 190,
+      "title": "Push Press (Halteres)",
+      "title_en": "Dumbbell Push Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "quadriceps",
+        "glutes",
+        "side_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-push-press"
+    },
+    {
+      "id": 191,
+      "title": "Remada Renegada (Halteres)",
+      "title_en": "Dumbbell Renegade Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts",
+        "abdominals"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-renegade-row"
+    },
+    {
+      "id": 192,
+      "title": "Rosca Inversa (Halteres)",
+      "title_en": "Dumbbell Reverse Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-reverse-curl"
+    },
+    {
+      "id": 193,
+      "title": "Afundo Reverso (Halteres)",
+      "title_en": "Dumbbell Reverse Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-reverse-lunge"
+    },
+    {
+      "id": 194,
+      "title": "Rosca de Punho Inversa (Halteres)",
+      "title_en": "Dumbbell Reverse Wrist Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "dumbbell-reverse-wrist-curl"
+    },
+    {
+      "id": 195,
+      "title": "Levantamento Terra Romeno (Halteres)",
+      "title_en": "Dumbbell Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-romanian-deadlift"
+    },
+    {
+      "id": 196,
+      "title": "Remada Seal (Halteres)",
+      "title_en": "Dumbbell Seal Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-seal-row"
+    },
+    {
+      "id": 197,
+      "title": "Panturrilha Sentado (Halteres)",
+      "title_en": "Dumbbell Seated Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-seated-calf-raise"
+    },
+    {
+      "id": 198,
+      "title": "Encolhimento (Halteres)",
+      "title_en": "Dumbbell Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "dumbbell-shrugs"
+    },
+    {
+      "id": 199,
+      "title": "Levantamento Terra Romeno Unilateral (Halteres)",
+      "title_en": "Dumbbell Single Leg Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-single-leg-romanian-deadlift"
+    },
+    {
+      "id": 200,
+      "title": "Tríceps Testa (Halteres)",
+      "title_en": "Dumbbell Skull Crushers",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-skull-crushers"
+    },
+    {
+      "id": 201,
+      "title": "Arranco Unilateral (Halter)",
+      "title_en": "Dumbbell Snatch",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "quadriceps",
+        "front_delts",
+        "lower_back"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "dumbbell-snatch"
+    },
+    {
+      "id": 202,
+      "title": "Afundo Estacionário (Halteres)",
+      "title_en": "Dumbbell Split Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-split-squat"
+    },
+    {
+      "id": 203,
+      "title": "Subida no Banco (Halteres)",
+      "title_en": "Dumbbell Step Ups",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "quadriceps"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-step-ups"
+    },
+    {
+      "id": 204,
+      "title": "Stiff (Halteres)",
+      "title_en": "Dumbbell Stiff Leg Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-stiff-leg-deadlift"
+    },
+    {
+      "id": 205,
+      "title": "Caminhada com Mala (Halter)",
+      "title_en": "Dumbbell Suitcase Carry",
+      "type": "short_distance_weight",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "forearms",
+        "traps"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "dumbbell-suitcase-carry"
+    },
+    {
+      "id": 206,
+      "title": "Agachamento Sumô (Halter)",
+      "title_en": "Dumbbell Sumo Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-sumo-squat"
+    },
+    {
+      "id": 207,
+      "title": "Tate Press (Halteres)",
+      "title_en": "Dumbbell Tate Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-tate-press"
+    },
+    {
+      "id": 208,
+      "title": "Thruster (Halteres)",
+      "title_en": "Dumbbell Thruster",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "front_delts",
+        "triceps"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-thruster"
+    },
+    {
+      "id": 209,
+      "title": "Tríceps Coice (Halter)",
+      "title_en": "Dumbbell Triceps Kickback",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "dumbbell-triceps-kickback"
+    },
+    {
+      "id": 210,
+      "title": "Remada Alta (Halteres)",
+      "title_en": "Dumbbell Upright Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [
+        "traps",
+        "biceps"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "dumbbell-upright-row"
+    },
+    {
+      "id": 211,
+      "title": "Passada (Halteres)",
+      "title_en": "Dumbbell Walking Lunges",
+      "type": "short_distance_weight",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "dumbbell-walking-lunges"
+    },
+    {
+      "id": 212,
+      "title": "Rosca de Punho Sentado (Halteres)",
+      "title_en": "Dumbbell Wrist Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "dumbbell-wrist-curl"
+    },
+    {
+      "id": 213,
+      "title": "Flexão Pike Elevada",
+      "title_en": "Elevated Pike Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "elevated-pike-push-up"
+    },
+    {
+      "id": 214,
+      "title": "Elíptico",
+      "title_en": "Elliptical Trainer",
+      "type": "distance_duration",
+      "primary_muscle_group": "cardio",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "elliptical-trainer"
+    },
+    {
+      "id": 215,
+      "title": "Rosca 21 (Barra W)",
+      "title_en": "EZ Bar 21s",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "ez-bar-21s"
+    },
+    {
+      "id": 216,
+      "title": "Rosca Direta (Barra W)",
+      "title_en": "EZ Bar Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "ez-bar-curl"
+    },
+    {
+      "id": 217,
+      "title": "Rosca Drag (Barra W)",
+      "title_en": "EZ Bar Drag Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "ez-bar-drag-curl"
+    },
+    {
+      "id": 218,
+      "title": "Tríceps Francês em Pé (Barra W)",
+      "title_en": "EZ Bar French Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "ez-bar-french-press"
+    },
+    {
+      "id": 219,
+      "title": "Tríceps Testa Inclinado (Barra W)",
+      "title_en": "EZ Bar Incline Skull Crusher",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "ez-bar-incline-skull-crusher"
+    },
+    {
+      "id": 220,
+      "title": "JM Press (Barra W)",
+      "title_en": "EZ Bar JM Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "ez-bar-jm-press"
+    },
+    {
+      "id": 221,
+      "title": "Rosca Scott (Barra W)",
+      "title_en": "EZ Bar Preacher Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "ez-bar-preacher-curl"
+    },
+    {
+      "id": 222,
+      "title": "Rosca Inversa (Barra W)",
+      "title_en": "EZ Bar Reverse Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "ez-bar-reverse-curl"
+    },
+    {
+      "id": 223,
+      "title": "Rosca Scott Inversa (Barra W)",
+      "title_en": "EZ Bar Reverse Preacher Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "ez-bar-reverse-preacher-curl"
+    },
+    {
+      "id": 224,
+      "title": "Rosca de Punho Inversa (Barra W)",
+      "title_en": "EZ Bar Reverse Wrist Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "ez-bar-reverse-wrist-curl"
+    },
+    {
+      "id": 225,
+      "title": "Tríceps Francês Sentado (Barra W)",
+      "title_en": "EZ Bar Seated Overhead Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "ez-bar-seated-overhead-extension"
+    },
+    {
+      "id": 226,
+      "title": "Tríceps Testa (Barra W)",
+      "title_en": "EZ Bar Skull Crusher",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "ez-bar-skull-crusher"
+    },
+    {
+      "id": 227,
+      "title": "Rosca Spider (Barra W)",
+      "title_en": "EZ Bar Spider Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "ez-bar-spider-curl"
+    },
+    {
+      "id": 228,
+      "title": "Remada Alta (Barra W)",
+      "title_en": "EZ Bar Upright Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [
+        "traps",
+        "biceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "ez-bar-upright-row"
+    },
+    {
+      "id": 229,
+      "title": "Rosca de Punho Sentado (Barra W)",
+      "title_en": "EZ Bar Wrist Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "ez-bar-wrist-curl"
+    },
+    {
+      "id": 230,
+      "title": "Face Pull (Polia)",
+      "title_en": "Face Pulls",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [
+        "back",
+        "traps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "face-pulls"
+    },
+    {
+      "id": 231,
+      "title": "Flexão de Dedos (Barra)",
+      "title_en": "Finger Curls",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "finger-curls"
+    },
+    {
+      "id": 232,
+      "title": "Abdominal Tesoura Vertical (Flutter Kick)",
+      "title_en": "Flutter Kicks",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "flutter-kicks"
+    },
+    {
+      "id": 233,
+      "title": "Tríceps Francês Sentado (Barra)",
+      "title_en": "French Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "french-press"
+    },
+    {
+      "id": 234,
+      "title": "Frog Pump (Peso Corporal)",
+      "title_en": "Frog Pumps",
+      "type": "reps_only",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "frog-pumps"
+    },
+    {
+      "id": 235,
+      "title": "Agachamento Frontal (Barra)",
+      "title_en": "Front Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "front-squat"
+    },
+    {
+      "id": 236,
+      "title": "Glute Ham Raise (GHR)",
+      "title_en": "Glute Ham Raise",
+      "type": "reps_only",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "glute-ham-raise"
+    },
+    {
+      "id": 237,
+      "title": "Glúteo Press (Máquina)",
+      "title_en": "Glute Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "glute-press"
+    },
+    {
+      "id": 238,
+      "title": "Remada Gorila (Kettlebell)",
+      "title_en": "Gorilla Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "gorilla-row"
+    },
+    {
+      "id": 239,
+      "title": "Supino Guilhotina (Barra)",
+      "title_en": "Guillotine Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "triceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "guillotine-press"
+    },
+    {
+      "id": 240,
+      "title": "Agachamento Hack (Máquina)",
+      "title_en": "Hack Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "hack-squat"
+    },
+    {
+      "id": 241,
+      "title": "Remada Semiajoelhado (Polia)",
+      "title_en": "Half-Kneeling Cable Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "half-kneeling-cable-row"
+    },
+    {
+      "id": 242,
+      "title": "Crucifixo Invertido Semiajoelhado (Polia)",
+      "title_en": "Half-Kneeling Reverse Cable Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "half-kneeling-reverse-cable-fly"
+    },
+    {
+      "id": 243,
+      "title": "Hang Clean (Barra)",
+      "title_en": "Hang Clean",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "quadriceps",
+        "traps",
+        "hamstrings",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "hang-clean"
+    },
+    {
+      "id": 244,
+      "title": "Elevação de Joelhos na Barra",
+      "title_en": "Hanging Knee Raise",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "hanging-knee-raise"
+    },
+    {
+      "id": 245,
+      "title": "Elevação de Pernas na Barra",
+      "title_en": "Hanging Leg Raise",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "hanging-leg-raise"
+    },
+    {
+      "id": 246,
+      "title": "Elevação de Joelhos Oblíqua na Barra",
+      "title_en": "Hanging Oblique Knee Raise",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "hanging-oblique-knee-raise"
+    },
+    {
+      "id": 247,
+      "title": "Abdominal Toque no Calcanhar",
+      "title_en": "Heel Touches",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "heel-touches"
+    },
+    {
+      "id": 248,
+      "title": "Remada Alta Articulada (Máquina)",
+      "title_en": "High Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "high-row"
+    },
+    {
+      "id": 249,
+      "title": "Flexão Hindu",
+      "title_en": "Hindu Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "triceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "hindu-push-up"
+    },
+    {
+      "id": 250,
+      "title": "Cadeira Abdutora (Máquina)",
+      "title_en": "Hip Abduction",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "hip-abduction"
+    },
+    {
+      "id": 251,
+      "title": "Cadeira Adutora (Máquina)",
+      "title_en": "Hip Adduction",
+      "type": "weight_reps",
+      "primary_muscle_group": "adductors",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "hip-adduction"
+    },
+    {
+      "id": 252,
+      "title": "Extensão de Quadril em Pé (Máquina)",
+      "title_en": "Hip Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "hip-extension"
+    },
+    {
+      "id": 253,
+      "title": "Canoa (Hollow Hold)",
+      "title_en": "Hollow Hold",
+      "type": "duration",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "hollow-hold"
+    },
+    {
+      "id": 254,
+      "title": "Extensão Lombar (Hiperextensão)",
+      "title_en": "Hyperextension",
+      "type": "reps_only",
+      "primary_muscle_group": "lower_back",
+      "secondary_muscle_groups": [
+        "glutes",
+        "hamstrings"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "hyperextension"
+    },
+    {
+      "id": 255,
+      "title": "Supino Inclinado (Máquina)",
+      "title_en": "Incline Chest Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "incline-chest-press"
+    },
+    {
+      "id": 256,
+      "title": "Rosca Inclinada (Halteres)",
+      "title_en": "Incline Dumbbell Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "incline-dumbbell-curl"
+    },
+    {
+      "id": 257,
+      "title": "Tríceps Testa Inclinado (Halteres)",
+      "title_en": "Incline Dumbbell Skull Crusher",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "incline-dumbbell-skull-crusher"
+    },
+    {
+      "id": 258,
+      "title": "Rosca Martelo Inclinada (Halteres)",
+      "title_en": "Incline Hammer Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [
+        "forearms"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "incline-hammer-curl"
+    },
+    {
+      "id": 259,
+      "title": "Supino Inclinado Pegada Neutra (Halteres)",
+      "title_en": "Incline Hammer Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "incline-hammer-press"
+    },
+    {
+      "id": 260,
+      "title": "Elevação Lateral Inclinada (Halter)",
+      "title_en": "Incline Lateral Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "incline-lateral-raise"
+    },
+    {
+      "id": 261,
+      "title": "Flexão Inclinada",
+      "title_en": "Incline Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "incline-push-up"
+    },
+    {
+      "id": 262,
+      "title": "Supino Articulado (Máquina)",
+      "title_en": "Iso-Lateral Chest Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "iso-lateral-chest-press"
+    },
+    {
+      "id": 263,
+      "title": "Supino Declinado Articulado (Máquina)",
+      "title_en": "Iso-Lateral Decline Chest Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "iso-lateral-decline-chest-press"
+    },
+    {
+      "id": 264,
+      "title": "Remada Articulada (Máquina)",
+      "title_en": "Iso-Lateral Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "iso-lateral-row"
+    },
+    {
+      "id": 265,
+      "title": "Desenvolvimento Articulado (Máquina)",
+      "title_en": "Iso-Lateral Shoulder Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "iso-lateral-shoulder-press"
+    },
+    {
+      "id": 266,
+      "title": "Puxada Articulada Unilateral (Máquina)",
+      "title_en": "Iso-Lateral Single-Arm Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "iso-lateral-single-arm-pulldown"
+    },
+    {
+      "id": 267,
+      "title": "Agachamento Jefferson (Barra)",
+      "title_en": "Jefferson Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "jefferson-squat"
+    },
+    {
+      "id": 268,
+      "title": "Pular Corda",
+      "title_en": "Jump Rope",
+      "type": "duration",
+      "primary_muscle_group": "cardio",
+      "secondary_muscle_groups": [],
+      "equipment": "other",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "jump-rope"
+    },
+    {
+      "id": 269,
+      "title": "Afundo com Salto",
+      "title_en": "Jumping Lunges",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "calves"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "jumping-lunges"
+    },
+    {
+      "id": 270,
+      "title": "Remada Curvada (Kettlebell)",
+      "title_en": "Kettlebell Bent Over Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "kettlebell-bent-over-row"
+    },
+    {
+      "id": 271,
+      "title": "Desenvolvimento Bottoms-Up (Kettlebell)",
+      "title_en": "Kettlebell Bottoms-Up Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "forearms"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-bottoms-up-press"
+    },
+    {
+      "id": 272,
+      "title": "Agachamento Búlgaro (Kettlebell)",
+      "title_en": "Kettlebell Bulgarian Split Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-bulgarian-split-squat"
+    },
+    {
+      "id": 273,
+      "title": "Clean (Kettlebell)",
+      "title_en": "Kettlebell Clean",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "quadriceps",
+        "traps",
+        "lower_back"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "kettlebell-clean"
+    },
+    {
+      "id": 274,
+      "title": "Agachamento Cossaco (Kettlebell)",
+      "title_en": "Kettlebell Cossack Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-cossack-squat"
+    },
+    {
+      "id": 275,
+      "title": "Caminhada do Fazendeiro (Kettlebell)",
+      "title_en": "Kettlebell Farmer's Walk",
+      "type": "short_distance_weight",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [
+        "forearms"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "kettlebell-farmers-walk"
+    },
+    {
+      "id": 276,
+      "title": "Supino no Chão (Kettlebell)",
+      "title_en": "Kettlebell Floor Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-floor-press"
+    },
+    {
+      "id": 277,
+      "title": "Agachamento Front Rack (Kettlebell)",
+      "title_en": "Kettlebell Front Rack Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-front-rack-squat"
+    },
+    {
+      "id": 278,
+      "title": "Agachamento Goblet (Kettlebell)",
+      "title_en": "Kettlebell Goblet Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-goblet-squat"
+    },
+    {
+      "id": 279,
+      "title": "Halo (Kettlebell)",
+      "title_en": "Kettlebell Halo",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "side_delts",
+        "traps"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-halo"
+    },
+    {
+      "id": 280,
+      "title": "High Pull (Kettlebell)",
+      "title_en": "Kettlebell High Pull",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [
+        "traps",
+        "glutes"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "kettlebell-high-pull"
+    },
+    {
+      "id": 281,
+      "title": "Push Press (Kettlebell)",
+      "title_en": "Kettlebell Push Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "quadriceps",
+        "glutes",
+        "side_delts"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-push-press"
+    },
+    {
+      "id": 282,
+      "title": "Caminhada Front Rack (Kettlebell)",
+      "title_en": "Kettlebell Rack Carry",
+      "type": "short_distance_weight",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "traps",
+        "front_delts"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "kettlebell-rack-carry"
+    },
+    {
+      "id": 283,
+      "title": "Remada Renegada (Kettlebell)",
+      "title_en": "Kettlebell Renegade Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts",
+        "abdominals"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "kettlebell-renegade-row"
+    },
+    {
+      "id": 284,
+      "title": "Afundo Reverso (Kettlebell)",
+      "title_en": "Kettlebell Reverse Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-reverse-lunge"
+    },
+    {
+      "id": 285,
+      "title": "Levantamento Terra Romeno (Kettlebell)",
+      "title_en": "Kettlebell Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "kettlebell-romanian-deadlift"
+    },
+    {
+      "id": 286,
+      "title": "Desenvolvimento (Kettlebell)",
+      "title_en": "Kettlebell Shoulder Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-shoulder-press"
+    },
+    {
+      "id": 287,
+      "title": "Encolhimento (Kettlebell)",
+      "title_en": "Kettlebell Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "kettlebell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "kettlebell-shrugs"
+    },
+    {
+      "id": 288,
+      "title": "Levantamento Terra Romeno Unilateral (Kettlebell)",
+      "title_en": "Kettlebell Single Leg Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "kettlebell-single-leg-romanian-deadlift"
+    },
+    {
+      "id": 289,
+      "title": "Arranco (Kettlebell)",
+      "title_en": "Kettlebell Snatch",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "quadriceps",
+        "front_delts",
+        "lower_back"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "kettlebell-snatch"
+    },
+    {
+      "id": 290,
+      "title": "Caminhada com Mala (Kettlebell)",
+      "title_en": "Kettlebell Suitcase Carry",
+      "type": "short_distance_weight",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "forearms",
+        "traps"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "kettlebell-suitcase-carry"
+    },
+    {
+      "id": 291,
+      "title": "Levantamento Terra Sumô (Kettlebell)",
+      "title_en": "Kettlebell Sumo Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "quadriceps",
+        "adductors",
+        "lower_back"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "kettlebell-sumo-deadlift"
+    },
+    {
+      "id": 292,
+      "title": "Swing (Kettlebell)",
+      "title_en": "Kettlebell Swing",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "lower_back"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "kettlebell-swing"
+    },
+    {
+      "id": 293,
+      "title": "Thruster (Kettlebell)",
+      "title_en": "Kettlebell Thruster",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "front_delts",
+        "triceps"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kettlebell-thruster"
+    },
+    {
+      "id": 294,
+      "title": "Windmill (Kettlebell)",
+      "title_en": "Kettlebell Windmill",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "glutes"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "kettlebell-windmill"
+    },
+    {
+      "id": 295,
+      "title": "Abdominal Ajoelhado (Polia)",
+      "title_en": "Kneeling Cable Crunch",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "kneeling-cable-crunch"
+    },
+    {
+      "id": 296,
+      "title": "Flexora Ajoelhado (Máquina)",
+      "title_en": "Kneeling Leg Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "kneeling-leg-curl"
+    },
+    {
+      "id": 297,
+      "title": "Flexão com Joelhos Apoiados",
+      "title_en": "Kneeling Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "kneeling-push-up"
+    },
+    {
+      "id": 298,
+      "title": "L-Sit (Sustentação)",
+      "title_en": "L-Sit Hold",
+      "type": "duration",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "l-sit-hold"
+    },
+    {
+      "id": 299,
+      "title": "Rotação 180° no Landmine (Barra)",
+      "title_en": "Landmine 180",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "landmine-180"
+    },
+    {
+      "id": 300,
+      "title": "Desenvolvimento no Landmine (Barra)",
+      "title_en": "Landmine Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "chest"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "landmine-press"
+    },
+    {
+      "id": 301,
+      "title": "Remada no Landmine (Barra)",
+      "title_en": "Landmine Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "landmine-row"
+    },
+    {
+      "id": 302,
+      "title": "Agachamento no Landmine (Barra)",
+      "title_en": "Landmine Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "landmine-squat"
+    },
+    {
+      "id": 303,
+      "title": "Supino Larsen (Barra)",
+      "title_en": "Larsen Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "larsen-press"
+    },
+    {
+      "id": 304,
+      "title": "Subida Lateral no Banco (Halteres)",
+      "title_en": "Lateral Step-Up",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "lateral-step-up"
+    },
+    {
+      "id": 305,
+      "title": "Elevação Lateral com Corpo Inclinado (Polia)",
+      "title_en": "Leaning Cable Lateral Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "leaning-cable-lateral-raise"
+    },
+    {
+      "id": 306,
+      "title": "Cadeira Extensora (Máquina)",
+      "title_en": "Leg Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "leg-extension"
+    },
+    {
+      "id": 307,
+      "title": "Leg Press (Máquina)",
+      "title_en": "Leg Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "leg-press"
+    },
+    {
+      "id": 308,
+      "title": "Leg Press 45° (Máquina)",
+      "title_en": "Leg Press (45°)",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "leg-press-45"
+    },
+    {
+      "id": 309,
+      "title": "Panturrilha no Leg Press (Máquina)",
+      "title_en": "Leg Press Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "leg-press-calf-raise"
+    },
+    {
+      "id": 310,
+      "title": "Elevação de Pernas Deitado",
+      "title_en": "Leg Raises",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "leg-raises"
+    },
+    {
+      "id": 311,
+      "title": "Crossover (Polia Baixa)",
+      "title_en": "Low Chest Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "low-chest-fly"
+    },
+    {
+      "id": 312,
+      "title": "Remada Baixa Articulada (Máquina)",
+      "title_en": "Low Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "low-row"
+    },
+    {
+      "id": 313,
+      "title": "Lu Raise (Halteres)",
+      "title_en": "Lu Raises",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "lu-raises"
+    },
+    {
+      "id": 314,
+      "title": "Rosca Deitado (Polia)",
+      "title_en": "Lying Cable Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "lying-cable-curl"
+    },
+    {
+      "id": 315,
+      "title": "Rosca Bíceps (Máquina)",
+      "title_en": "Machine Biceps Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "machine-biceps-curl"
+    },
+    {
+      "id": 316,
+      "title": "Crucifixo (Máquina)",
+      "title_en": "Machine Chest Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "machine-chest-fly"
+    },
+    {
+      "id": 317,
+      "title": "Remada com Apoio de Peito (Máquina)",
+      "title_en": "Machine Chest Supported Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "machine-chest-supported-row"
+    },
+    {
+      "id": 318,
+      "title": "Abdominal (Máquina)",
+      "title_en": "Machine Crunch",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "machine-crunch"
+    },
+    {
+      "id": 319,
+      "title": "Panturrilha Burrinho (Máquina)",
+      "title_en": "Machine Donkey Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "machine-donkey-calf-raise"
+    },
+    {
+      "id": 320,
+      "title": "Glúteo Coice Ajoelhado (Máquina)",
+      "title_en": "Machine Glute Kickback",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "machine-glute-kickback"
+    },
+    {
+      "id": 321,
+      "title": "Elevação Pélvica (Máquina)",
+      "title_en": "Machine Hip Thrust",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "machine-hip-thrust"
+    },
+    {
+      "id": 322,
+      "title": "Puxada Frontal (Máquina)",
+      "title_en": "Machine Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "machine-lat-pulldown"
+    },
+    {
+      "id": 323,
+      "title": "Elevação Lateral (Máquina)",
+      "title_en": "Machine Lateral Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "machine-lateral-raise"
+    },
+    {
+      "id": 324,
+      "title": "Mesa Flexora (Máquina)",
+      "title_en": "Machine Lying Leg Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "machine-lying-leg-curl"
+    },
+    {
+      "id": 325,
+      "title": "Tríceps Francês (Máquina)",
+      "title_en": "Machine Overhead Triceps Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "machine-overhead-triceps-extension"
+    },
+    {
+      "id": 326,
+      "title": "Rosca Scott (Máquina)",
+      "title_en": "Machine Preacher Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "machine-preacher-curl"
+    },
+    {
+      "id": 327,
+      "title": "Pullover (Máquina)",
+      "title_en": "Machine Pullover",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "chest"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "machine-pullover"
+    },
+    {
+      "id": 328,
+      "title": "Remada para Deltoide Posterior (Máquina)",
+      "title_en": "Machine Rear Delt Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [
+        "biceps",
+        "traps",
+        "back"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "machine-rear-delt-row"
+    },
+    {
+      "id": 329,
+      "title": "Puxada Frontal Supinada (Máquina)",
+      "title_en": "Machine Reverse Grip Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "machine-reverse-grip-pulldown"
+    },
+    {
+      "id": 330,
+      "title": "Desenvolvimento Sentado (Máquina)",
+      "title_en": "Machine Shoulder Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "machine-shoulder-press"
+    },
+    {
+      "id": 331,
+      "title": "Encolhimento (Máquina)",
+      "title_en": "Machine Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "machine-shrugs"
+    },
+    {
+      "id": 332,
+      "title": "Flexora em Pé (Máquina)",
+      "title_en": "Machine Standing Leg Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "machine-standing-leg-curl"
+    },
+    {
+      "id": 333,
+      "title": "Puxada Frontal Pegada Aberta (Máquina)",
+      "title_en": "Machine Wide Grip Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "machine-wide-grip-lat-pulldown"
+    },
+    {
+      "id": 334,
+      "title": "Remada Meadows (Barra)",
+      "title_en": "Meadows Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "meadows-row"
+    },
+    {
+      "id": 335,
+      "title": "Escalador (Mountain Climber)",
+      "title_en": "Mountain Climbers",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "mountain-climbers"
+    },
+    {
+      "id": 336,
+      "title": "Muscle Up",
+      "title_en": "Muscle Up",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "chest",
+        "triceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "muscle-up"
+    },
+    {
+      "id": 337,
+      "title": "Barra Fixa Pegada Neutra",
+      "title_en": "Neutral Grip Chin-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "neutral-grip-chin-up"
+    },
+    {
+      "id": 338,
+      "title": "Puxada Frontal Pegada Neutra (Polia)",
+      "title_en": "Neutral Grip Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "neutral-grip-pulldown"
+    },
+    {
+      "id": 339,
+      "title": "Flexão Nórdica",
+      "title_en": "Nordic Curl",
+      "type": "reps_only",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "nordic-curl"
+    },
+    {
+      "id": 340,
+      "title": "Abdominal Oblíquo (Polia)",
+      "title_en": "Oblique Cable Crunch",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "oblique-cable-crunch"
+    },
+    {
+      "id": 341,
+      "title": "Rosca na Polia Alta (Duplo Bíceps)",
+      "title_en": "Overhead Cable Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "overhead-cable-curl"
+    },
+    {
+      "id": 342,
+      "title": "Desenvolvimento em Pé (Barra)",
+      "title_en": "Overhead Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "overhead-press"
+    },
+    {
+      "id": 343,
+      "title": "Encolhimento acima da Cabeça (Barra)",
+      "title_en": "Overhead Shrug",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "overhead-shrug"
+    },
+    {
+      "id": 344,
+      "title": "Pallof Press (Polia)",
+      "title_en": "Pallof Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "pallof-press"
+    },
+    {
+      "id": 345,
+      "title": "Supino com Pausa (Barra)",
+      "title_en": "Pause Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "pause-bench-press"
+    },
+    {
+      "id": 346,
+      "title": "Agachamento com Pausa (Barra)",
+      "title_en": "Pause Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "pause-squat"
+    },
+    {
+      "id": 347,
+      "title": "Voador (Peck Deck)",
+      "title_en": "Pec Deck",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "pec-deck"
+    },
+    {
+      "id": 348,
+      "title": "Remada Pendlay (Barra)",
+      "title_en": "Pendlay Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "pendlay-row"
+    },
+    {
+      "id": 349,
+      "title": "Agachamento Pêndulo (Máquina)",
+      "title_en": "Pendulum Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "pendulum-squat"
+    },
+    {
+      "id": 350,
+      "title": "Flexão Pike",
+      "title_en": "Pike Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "pike-push-up"
+    },
+    {
+      "id": 351,
+      "title": "Supino nos Pinos (Barra)",
+      "title_en": "Pin Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "pin-press"
+    },
+    {
+      "id": 352,
+      "title": "Agachamento nos Pinos (Barra)",
+      "title_en": "Pin Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "pin-squat"
+    },
+    {
+      "id": 353,
+      "title": "Agachamento Pistola",
+      "title_en": "Pistol Squat",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "pistol-squat"
+    },
+    {
+      "id": 354,
+      "title": "Prancha",
+      "title_en": "Plank",
+      "type": "duration",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "plank"
+    },
+    {
+      "id": 355,
+      "title": "Prancha Dinâmica (Sobe e Desce)",
+      "title_en": "Plank to Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "chest",
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "plank-to-push-up"
+    },
+    {
+      "id": 356,
+      "title": "Elevação Frontal (Anilha)",
+      "title_en": "Plate Front Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "plate",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "plate-front-raise"
+    },
+    {
+      "id": 357,
+      "title": "Elevação Powell (Halter)",
+      "title_en": "Powell Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "powell-raise"
+    },
+    {
+      "id": 358,
+      "title": "Power Clean (Barra)",
+      "title_en": "Power Clean",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "quadriceps",
+        "traps",
+        "hamstrings"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "power-clean"
+    },
+    {
+      "id": 359,
+      "title": "Encolhimento Explosivo (Barra)",
+      "title_en": "Power Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "power-shrugs"
+    },
+    {
+      "id": 360,
+      "title": "Power Snatch (Barra)",
+      "title_en": "Power Snatch",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "quadriceps",
+        "front_delts",
+        "traps",
+        "hamstrings"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "power-snatch"
+    },
+    {
+      "id": 361,
+      "title": "Flexão Pseudo Planche",
+      "title_en": "Pseudo Planche Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "triceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "pseudo-planche-push-up"
+    },
+    {
+      "id": 362,
+      "title": "Pull Through (Polia)",
+      "title_en": "Pull Through",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "pull-through"
+    },
+    {
+      "id": 363,
+      "title": "Barra Fixa",
+      "title_en": "Pull-Ups",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "pull-ups"
+    },
+    {
+      "id": 364,
+      "title": "Flexão de Braço",
+      "title_en": "Push-Ups",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "push-ups"
+    },
+    {
+      "id": 365,
+      "title": "Rack Pull (Barra)",
+      "title_en": "Rack Pull",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "traps",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "rack-pull"
+    },
+    {
+      "id": 366,
+      "title": "Crucifixo Invertido (Halteres)",
+      "title_en": "Rear Delt Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "rear-delt-fly"
+    },
+    {
+      "id": 367,
+      "title": "Abdominal Reverso",
+      "title_en": "Reverse Crunch",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "reverse-crunch"
+    },
+    {
+      "id": 368,
+      "title": "Supino Pegada Supinada (Barra)",
+      "title_en": "Reverse Grip Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "reverse-grip-bench-press"
+    },
+    {
+      "id": 369,
+      "title": "Tríceps Pulley Pegada Inversa (Polia)",
+      "title_en": "Reverse Grip Pushdown",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "reverse-grip-pushdown"
+    },
+    {
+      "id": 370,
+      "title": "Remada Cavalinho Supinada (Máquina)",
+      "title_en": "Reverse Grip T-Bar Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "reverse-grip-t-bar-row"
+    },
+    {
+      "id": 371,
+      "title": "Agachamento Hack Invertido (Máquina)",
+      "title_en": "Reverse Hack Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "reverse-hack-squat"
+    },
+    {
+      "id": 372,
+      "title": "Hiperextensão Reversa (Máquina)",
+      "title_en": "Reverse Hyperextension",
+      "type": "weight_reps",
+      "primary_muscle_group": "lower_back",
+      "secondary_muscle_groups": [
+        "glutes",
+        "hamstrings"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "reverse-hyperextension"
+    },
+    {
+      "id": 373,
+      "title": "Flexão Nórdica Reversa",
+      "title_en": "Reverse Nordic Curl",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "reverse-nordic-curl"
+    },
+    {
+      "id": 374,
+      "title": "Crucifixo Invertido (Máquina)",
+      "title_en": "Reverse Pec Deck",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "reverse-pec-deck"
+    },
+    {
+      "id": 375,
+      "title": "Rotação de Tronco na Polia (de Baixo para Cima)",
+      "title_en": "Reverse Wood Chop",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "reverse-wood-chop"
+    },
+    {
+      "id": 376,
+      "title": "Puxada Frontal com Corda (Polia)",
+      "title_en": "Rope Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "rope-lat-pulldown"
+    },
+    {
+      "id": 377,
+      "title": "Tríceps Corda (Polia)",
+      "title_en": "Rope Pushdown",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "rope-pushdown"
+    },
+    {
+      "id": 378,
+      "title": "Remo Ergômetro",
+      "title_en": "Rowing Machine",
+      "type": "distance_duration",
+      "primary_muscle_group": "cardio",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "rowing-machine"
+    },
+    {
+      "id": 379,
+      "title": "Russian Twist (Peso Corporal)",
+      "title_en": "Russian Twist",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "russian-twist"
+    },
+    {
+      "id": 380,
+      "title": "Agachamento (Barra Safety)",
+      "title_en": "Safety Bar Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "safety-bar-squat"
+    },
+    {
+      "id": 381,
+      "title": "Barra Fixa Escapular",
+      "title_en": "Scapular Pull-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "traps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "scapular-pull-up"
+    },
+    {
+      "id": 382,
+      "title": "Abdominal Tesoura",
+      "title_en": "Scissor Kicks",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "scissor-kicks"
+    },
+    {
+      "id": 383,
+      "title": "Desenvolvimento Scott (Halteres)",
+      "title_en": "Scott Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "side_delts",
+        "triceps"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "scott-press"
+    },
+    {
+      "id": 384,
+      "title": "Extensão Lombar (Máquina)",
+      "title_en": "Seated Back Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "lower_back",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "seated-back-extension"
+    },
+    {
+      "id": 385,
+      "title": "Remada Baixa com Triângulo (Polia)",
+      "title_en": "Seated Cable Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "seated-cable-row"
+    },
+    {
+      "id": 386,
+      "title": "Panturrilha Sentado (Máquina)",
+      "title_en": "Seated Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "seated-calf-raise"
+    },
+    {
+      "id": 387,
+      "title": "Desenvolvimento Sentado (Halteres)",
+      "title_en": "Seated Dumbbell Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "seated-dumbbell-press"
+    },
+    {
+      "id": 388,
+      "title": "Elevação Frontal Sentado (Halteres)",
+      "title_en": "Seated Front Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "seated-front-raise"
+    },
+    {
+      "id": 389,
+      "title": "Elevação Lateral Sentado (Halteres)",
+      "title_en": "Seated Lateral Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "seated-lateral-raise"
+    },
+    {
+      "id": 390,
+      "title": "Cadeira Flexora (Máquina)",
+      "title_en": "Seated Leg Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "seated-leg-curl"
+    },
+    {
+      "id": 391,
+      "title": "Desenvolvimento Sentado (Barra)",
+      "title_en": "Seated Overhead Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "seated-overhead-press"
+    },
+    {
+      "id": 392,
+      "title": "Remada Sentada (Máquina)",
+      "title_en": "Seated Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "seated-row"
+    },
+    {
+      "id": 393,
+      "title": "Cadeira Flexora Unilateral (Máquina)",
+      "title_en": "Seated Single-Leg Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "seated-single-leg-curl"
+    },
+    {
+      "id": 394,
+      "title": "Rotação de Tronco (Máquina)",
+      "title_en": "Seated Twist",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "seated-twist"
+    },
+    {
+      "id": 395,
+      "title": "Agachamento Camarão (Shrimp Squat)",
+      "title_en": "Shrimp Squat",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "shrimp-squat"
+    },
+    {
+      "id": 396,
+      "title": "Flexão Lateral de Tronco (Halter)",
+      "title_en": "Side Bend",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "side-bend"
+    },
+    {
+      "id": 397,
+      "title": "Prancha Lateral",
+      "title_en": "Side Plank",
+      "type": "duration",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "side-plank"
+    },
+    {
+      "id": 398,
+      "title": "Crossover Unilateral (Polia)",
+      "title_en": "Single-Arm Cable Chest Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "single-arm-cable-chest-fly"
+    },
+    {
+      "id": 399,
+      "title": "Supino Unilateral em Pé (Polia)",
+      "title_en": "Single-Arm Cable Chest Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "single-arm-cable-chest-press"
+    },
+    {
+      "id": 400,
+      "title": "Elevação Lateral Unilateral (Polia)",
+      "title_en": "Single-Arm Cable Lateral Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "single-arm-cable-lateral-raise"
+    },
+    {
+      "id": 401,
+      "title": "Tríceps Francês Unilateral (Polia)",
+      "title_en": "Single-Arm Cable Overhead Triceps Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "single-arm-cable-overhead-triceps-extension"
+    },
+    {
+      "id": 402,
+      "title": "Crucifixo Invertido Unilateral (Polia)",
+      "title_en": "Single-Arm Cable Rear Delt Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "single-arm-cable-rear-delt-fly"
+    },
+    {
+      "id": 403,
+      "title": "Remada Unilateral (Polia)",
+      "title_en": "Single Arm Cable Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "single-arm-cable-row"
+    },
+    {
+      "id": 404,
+      "title": "Supino Reto Unilateral (Halter)",
+      "title_en": "Single-Arm Dumbbell Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "single-arm-dumbbell-bench-press"
+    },
+    {
+      "id": 405,
+      "title": "Desenvolvimento Unilateral (Halter)",
+      "title_en": "Single-Arm Dumbbell Overhead Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "single-arm-dumbbell-overhead-press"
+    },
+    {
+      "id": 406,
+      "title": "Remada Serrote (Halter)",
+      "title_en": "Single Arm Dumbbell Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "single-arm-dumbbell-row"
+    },
+    {
+      "id": 407,
+      "title": "Rosca Unilateral na Polia Alta",
+      "title_en": "Single-Arm High Cable Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "single-arm-high-cable-curl"
+    },
+    {
+      "id": 408,
+      "title": "Supino Inclinado Unilateral (Halter)",
+      "title_en": "Single-Arm Incline Dumbbell Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "single-arm-incline-dumbbell-press"
+    },
+    {
+      "id": 409,
+      "title": "Swing Unilateral (Kettlebell)",
+      "title_en": "Single-Arm Kettlebell Swing",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "lower_back"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "single-arm-kettlebell-swing"
+    },
+    {
+      "id": 410,
+      "title": "Desenvolvimento Unilateral no Landmine (Barra)",
+      "title_en": "Single-Arm Landmine Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "chest"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "single-arm-landmine-press"
+    },
+    {
+      "id": 411,
+      "title": "Puxada Unilateral (Polia)",
+      "title_en": "Single Arm Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "single-arm-lat-pulldown"
+    },
+    {
+      "id": 412,
+      "title": "Remada Unilateral (Máquina)",
+      "title_en": "Single-Arm Lever Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "single-arm-lever-row"
+    },
+    {
+      "id": 413,
+      "title": "Tríceps Pulley Unilateral (Polia)",
+      "title_en": "Single Arm Pushdown",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "single-arm-pushdown"
+    },
+    {
+      "id": 414,
+      "title": "Panturrilha em Pé Unilateral (Peso Corporal)",
+      "title_en": "Single Leg Calf Raise",
+      "type": "reps_only",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "single-leg-calf-raise"
+    },
+    {
+      "id": 415,
+      "title": "Mesa Flexora Unilateral (Máquina)",
+      "title_en": "Single Leg Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "single-leg-curl"
+    },
+    {
+      "id": 416,
+      "title": "Cadeira Extensora Unilateral (Máquina)",
+      "title_en": "Single Leg Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "single-leg-extension"
+    },
+    {
+      "id": 417,
+      "title": "Ponte de Glúteo Unilateral",
+      "title_en": "Single Leg Glute Bridge",
+      "type": "reps_only",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "single-leg-glute-bridge"
+    },
+    {
+      "id": 418,
+      "title": "Elevação Pélvica Unilateral (Halter)",
+      "title_en": "Single-Leg Hip Thrust",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "single-leg-hip-thrust"
+    },
+    {
+      "id": 419,
+      "title": "Leg Press Unilateral (Máquina)",
+      "title_en": "Single Leg Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "single-leg-press"
+    },
+    {
+      "id": 420,
+      "title": "Agachamento Sissy (Peso Corporal)",
+      "title_en": "Sissy Squat",
+      "type": "reps_only",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "sissy-squat"
+    },
+    {
+      "id": 421,
+      "title": "Abdominal Completo",
+      "title_en": "Sit-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "sit-up"
+    },
+    {
+      "id": 422,
+      "title": "Ski Erg",
+      "title_en": "Ski Erg",
+      "type": "distance_duration",
+      "primary_muscle_group": "cardio",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "ski-erg"
+    },
+    {
+      "id": 423,
+      "title": "Empurrada de Trenó",
+      "title_en": "Sled Push",
+      "type": "short_distance_weight",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "calves"
+      ],
+      "equipment": "other",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "sled-push"
+    },
+    {
+      "id": 424,
+      "title": "Desenvolvimento por Trás da Nuca (Smith)",
+      "title_en": "Smith Behind Neck Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-behind-neck-press"
+    },
+    {
+      "id": 425,
+      "title": "Supino Reto (Smith)",
+      "title_en": "Smith Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-bench-press"
+    },
+    {
+      "id": 426,
+      "title": "Remada Curvada (Smith)",
+      "title_en": "Smith Bent Over Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "smith-bent-over-row"
+    },
+    {
+      "id": 427,
+      "title": "Agachamento Búlgaro (Smith)",
+      "title_en": "Smith Bulgarian Split Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-bulgarian-split-squat"
+    },
+    {
+      "id": 428,
+      "title": "Panturrilha em Pé (Smith)",
+      "title_en": "Smith Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "smith_machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "smith-calf-raise"
+    },
+    {
+      "id": 429,
+      "title": "Supino Pegada Fechada (Smith)",
+      "title_en": "Smith Close Grip Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-close-grip-bench-press"
+    },
+    {
+      "id": 430,
+      "title": "Levantamento Terra (Smith)",
+      "title_en": "Smith Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "lower_back",
+        "traps",
+        "quadriceps"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "smith-deadlift"
+    },
+    {
+      "id": 431,
+      "title": "Supino Declinado (Smith)",
+      "title_en": "Smith Decline Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-decline-bench-press"
+    },
+    {
+      "id": 432,
+      "title": "Rosca Drag (Smith)",
+      "title_en": "Smith Drag Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "smith_machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "smith-drag-curl"
+    },
+    {
+      "id": 433,
+      "title": "Supino no Chão (Smith)",
+      "title_en": "Smith Floor Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-floor-press"
+    },
+    {
+      "id": 434,
+      "title": "Agachamento Frontal (Smith)",
+      "title_en": "Smith Front Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-front-squat"
+    },
+    {
+      "id": 435,
+      "title": "Bom Dia (Smith)",
+      "title_en": "Smith Good Morning",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "smith-good-morning"
+    },
+    {
+      "id": 436,
+      "title": "Elevação Pélvica (Smith)",
+      "title_en": "Smith Hip Thrust",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [],
+      "equipment": "smith_machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "smith-hip-thrust"
+    },
+    {
+      "id": 437,
+      "title": "Supino Inclinado (Smith)",
+      "title_en": "Smith Incline Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-incline-bench-press"
+    },
+    {
+      "id": 438,
+      "title": "Remada Invertida (Smith)",
+      "title_en": "Smith Inverted Row",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "smith-inverted-row"
+    },
+    {
+      "id": 439,
+      "title": "JM Press (Smith)",
+      "title_en": "Smith JM Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [
+        "chest",
+        "front_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-jm-press"
+    },
+    {
+      "id": 440,
+      "title": "Afundo (Smith)",
+      "title_en": "Smith Lunges",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-lunges"
+    },
+    {
+      "id": 441,
+      "title": "Afundo Reverso (Smith)",
+      "title_en": "Smith Reverse Lunge",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-reverse-lunge"
+    },
+    {
+      "id": 442,
+      "title": "Levantamento Terra Romeno (Smith)",
+      "title_en": "Smith Romanian Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "smith-romanian-deadlift"
+    },
+    {
+      "id": 443,
+      "title": "Panturrilha Sentado (Smith)",
+      "title_en": "Smith Seated Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "smith_machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "smith-seated-calf-raise"
+    },
+    {
+      "id": 444,
+      "title": "Desenvolvimento Sentado (Smith)",
+      "title_en": "Smith Shoulder Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-shoulder-press"
+    },
+    {
+      "id": 445,
+      "title": "Encolhimento (Smith)",
+      "title_en": "Smith Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "smith_machine",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "smith-shrugs"
+    },
+    {
+      "id": 446,
+      "title": "Afundo Estacionário (Smith)",
+      "title_en": "Smith Split Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-split-squat"
+    },
+    {
+      "id": 447,
+      "title": "Agachamento (Smith)",
+      "title_en": "Smith Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-squat"
+    },
+    {
+      "id": 448,
+      "title": "Stiff (Smith)",
+      "title_en": "Smith Stiff Leg Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "hamstrings",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "smith-stiff-leg-deadlift"
+    },
+    {
+      "id": 449,
+      "title": "Agachamento Sumô (Smith)",
+      "title_en": "Smith Sumo Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "adductors"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "smith-sumo-squat"
+    },
+    {
+      "id": 450,
+      "title": "Remada Alta (Smith)",
+      "title_en": "Smith Upright Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [
+        "traps",
+        "biceps"
+      ],
+      "equipment": "smith_machine",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "smith-upright-row"
+    },
+    {
+      "id": 451,
+      "title": "Arranco (Barra)",
+      "title_en": "Snatch",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "quadriceps",
+        "front_delts",
+        "traps",
+        "hamstrings"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "snatch"
+    },
+    {
+      "id": 452,
+      "title": "Levantamento Terra Pegada de Arranco (Barra)",
+      "title_en": "Snatch Grip Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "hamstrings",
+        "quadriceps",
+        "traps",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "snatch-grip-deadlift"
+    },
+    {
+      "id": 453,
+      "title": "Rosca Spider (Halteres)",
+      "title_en": "Spider Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "spider-curl"
+    },
+    {
+      "id": 454,
+      "title": "Split Jerk (Barra)",
+      "title_en": "Split Jerk",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "glutes",
+        "triceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "split-jerk"
+    },
+    {
+      "id": 455,
+      "title": "Supino Spoto (Barra)",
+      "title_en": "Spoto Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "spoto-press"
+    },
+    {
+      "id": 456,
+      "title": "Supino Squeeze (Halteres)",
+      "title_en": "Squeeze Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "squeeze-press"
+    },
+    {
+      "id": 457,
+      "title": "Simulador de Escada",
+      "title_en": "Stair Machine",
+      "type": "floors_duration",
+      "primary_muscle_group": "cardio",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "stair-machine"
+    },
+    {
+      "id": 458,
+      "title": "Abdominal em Pé (Polia)",
+      "title_en": "Standing Cable Crunch",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "standing-cable-crunch"
+    },
+    {
+      "id": 459,
+      "title": "Crucifixo Invertido (Polia)",
+      "title_en": "Standing Cable Reverse Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "rear_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "standing-cable-reverse-fly"
+    },
+    {
+      "id": 460,
+      "title": "Remada em Pé (Polia)",
+      "title_en": "Standing Cable Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "standing-cable-row"
+    },
+    {
+      "id": 461,
+      "title": "Panturrilha em Pé (Máquina)",
+      "title_en": "Standing Calf Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "calves",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "standing-calf-raise"
+    },
+    {
+      "id": 462,
+      "title": "Crucifixo em Pé (Máquina)",
+      "title_en": "Standing Chest Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "standing-chest-fly"
+    },
+    {
+      "id": 463,
+      "title": "Desenvolvimento em Pé (Halteres)",
+      "title_en": "Standing Dumbbell Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "standing-dumbbell-press"
+    },
+    {
+      "id": 464,
+      "title": "Elevação Lateral em Pé (Máquina)",
+      "title_en": "Standing Lateral Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "standing-lateral-raise"
+    },
+    {
+      "id": 465,
+      "title": "Bicicleta Ergométrica",
+      "title_en": "Stationary Bike",
+      "type": "distance_duration",
+      "primary_muscle_group": "cardio",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "stationary-bike"
+    },
+    {
+      "id": 466,
+      "title": "Pulldown com Braços Estendidos (Polia)",
+      "title_en": "Straight Arm Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "triceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "straight-arm-pulldown"
+    },
+    {
+      "id": 467,
+      "title": "Rosca Estrita na Parede (Barra)",
+      "title_en": "Strict Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "strict-curl"
+    },
+    {
+      "id": 468,
+      "title": "Superman (Extensão Lombar no Solo)",
+      "title_en": "Superman",
+      "type": "reps_only",
+      "primary_muscle_group": "lower_back",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "superman"
+    },
+    {
+      "id": 469,
+      "title": "Svend Press (Halter)",
+      "title_en": "Svend Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "front_delts"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "svend-press"
+    },
+    {
+      "id": 470,
+      "title": "Remada Cavalinho (Barra)",
+      "title_en": "T-Bar Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "t-bar-row"
+    },
+    {
+      "id": 471,
+      "title": "Elevação de Tibial Anterior (Máquina)",
+      "title_en": "Tibialis Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "tibialis",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "tibialis-raise"
+    },
+    {
+      "id": 472,
+      "title": "Toes to Bar (Pés na Barra)",
+      "title_en": "Toes-to-Bar",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "toes-to-bar"
+    },
+    {
+      "id": 473,
+      "title": "Levantamento Terra (Barra Hexagonal)",
+      "title_en": "Trap Bar Deadlift",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "quadriceps",
+        "hamstrings",
+        "traps",
+        "lower_back"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "trap-bar-deadlift"
+    },
+    {
+      "id": 474,
+      "title": "Encolhimento (Barra Hexagonal)",
+      "title_en": "Trap Bar Shrugs",
+      "type": "weight_reps",
+      "primary_muscle_group": "traps",
+      "secondary_muscle_groups": [],
+      "equipment": "barbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "trap-bar-shrugs"
+    },
+    {
+      "id": 475,
+      "title": "Esteira",
+      "title_en": "Treadmill",
+      "type": "distance_duration",
+      "primary_muscle_group": "cardio",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "treadmill"
+    },
+    {
+      "id": 476,
+      "title": "Extensão de Tríceps (Máquina)",
+      "title_en": "Triceps Extension",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "triceps-extension"
+    },
+    {
+      "id": 477,
+      "title": "Tríceps Pulley (Barra Reta)",
+      "title_en": "Triceps Pushdown",
+      "type": "weight_reps",
+      "primary_muscle_group": "triceps",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "triceps-pushdown"
+    },
+    {
+      "id": 478,
+      "title": "Levantamento Turco (Kettlebell)",
+      "title_en": "Turkish Get-Up",
+      "type": "weight_reps",
+      "primary_muscle_group": "glutes",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "abdominals"
+      ],
+      "equipment": "kettlebell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "turkish-get-up"
+    },
+    {
+      "id": 479,
+      "title": "Puxada Frontal com Triângulo (Polia)",
+      "title_en": "V-Bar Lat Pulldown",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "v-bar-lat-pulldown"
+    },
+    {
+      "id": 480,
+      "title": "Agachamento V-Squat (Máquina)",
+      "title_en": "V-Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "v-squat"
+    },
+    {
+      "id": 481,
+      "title": "Abdominal V-Up",
+      "title_en": "V-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "v-up"
+    },
+    {
+      "id": 482,
+      "title": "Crucifixo Vertical (Máquina)",
+      "title_en": "Vertical Chest Fly",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [],
+      "equipment": "machine",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "vertical-chest-fly"
+    },
+    {
+      "id": 483,
+      "title": "Leg Press Vertical (Máquina)",
+      "title_en": "Vertical Leg Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "vertical-leg-press"
+    },
+    {
+      "id": 484,
+      "title": "Viking Press (Máquina)",
+      "title_en": "Viking Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "front_delts",
+      "secondary_muscle_groups": [
+        "triceps",
+        "side_delts"
+      ],
+      "equipment": "machine",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "viking-press"
+    },
+    {
+      "id": 485,
+      "title": "Rosca Garçom (Halter)",
+      "title_en": "Waiter Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "waiter-curl"
+    },
+    {
+      "id": 486,
+      "title": "Barra Fixa Supinada (Com Peso)",
+      "title_en": "Weighted Chin-Up",
+      "type": "bodyweight_weighted",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "weighted-chin-up"
+    },
+    {
+      "id": 487,
+      "title": "Abdominal Completo Declinado (Com Peso)",
+      "title_en": "Weighted Decline Sit-Up",
+      "type": "bodyweight_weighted",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [
+        "hip_flexors"
+      ],
+      "equipment": "plate",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "weighted-decline-sit-up"
+    },
+    {
+      "id": 488,
+      "title": "Paralelas (Com Peso)",
+      "title_en": "Weighted Dip",
+      "type": "bodyweight_weighted",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "weighted-dip"
+    },
+    {
+      "id": 489,
+      "title": "Extensão Lombar (Hiperextensão com Peso)",
+      "title_en": "Weighted Hyperextension",
+      "type": "bodyweight_weighted",
+      "primary_muscle_group": "lower_back",
+      "secondary_muscle_groups": [
+        "glutes",
+        "hamstrings"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": null,
+      "slug": "weighted-hyperextension"
+    },
+    {
+      "id": 490,
+      "title": "Barra Fixa (Com Peso)",
+      "title_en": "Weighted Pull-Up",
+      "type": "bodyweight_weighted",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "weighted-pull-up"
+    },
+    {
+      "id": 491,
+      "title": "Russian Twist (Com Peso)",
+      "title_en": "Weighted Russian Twist",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "dumbbell",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "weighted-russian-twist"
+    },
+    {
+      "id": 492,
+      "title": "Supino Pegada Aberta (Barra)",
+      "title_en": "Wide Grip Bench Press",
+      "type": "weight_reps",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "front_delts",
+        "triceps"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "wide-grip-bench-press"
+    },
+    {
+      "id": 493,
+      "title": "Barra Fixa Pegada Aberta",
+      "title_en": "Wide Grip Pull-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "wide-grip-pull-up"
+    },
+    {
+      "id": 494,
+      "title": "Remada Baixa Pegada Aberta (Polia)",
+      "title_en": "Wide Grip Seated Cable Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts",
+        "traps"
+      ],
+      "equipment": "cable",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "wide-grip-seated-cable-row"
+    },
+    {
+      "id": 495,
+      "title": "Flexão de Braço Aberta",
+      "title_en": "Wide Push-Up",
+      "type": "reps_only",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "front_delts"
+      ],
+      "equipment": "bodyweight",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "wide-push-up"
+    },
+    {
+      "id": 496,
+      "title": "Abdominal Limpador de Para-brisa",
+      "title_en": "Windshield Wipers",
+      "type": "reps_only",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "bodyweight",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "windshield-wipers"
+    },
+    {
+      "id": 497,
+      "title": "Rotação de Tronco na Polia (de Cima para Baixo)",
+      "title_en": "Wood Chop",
+      "type": "weight_reps",
+      "primary_muscle_group": "abdominals",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": null,
+      "slug": "wood-chop"
+    },
+    {
+      "id": 498,
+      "title": "Rolo de Punho",
+      "title_en": "Wrist Roller",
+      "type": "weight_reps",
+      "primary_muscle_group": "forearms",
+      "secondary_muscle_groups": [],
+      "equipment": "other",
+      "mechanic": "isolation",
+      "movement": "pull",
+      "slug": "wrist-roller"
+    },
+    {
+      "id": 499,
+      "title": "Elevação em Y Unilateral (Polia)",
+      "title_en": "Y Raise",
+      "type": "weight_reps",
+      "primary_muscle_group": "side_delts",
+      "secondary_muscle_groups": [],
+      "equipment": "cable",
+      "mechanic": "isolation",
+      "movement": "push",
+      "slug": "y-raise"
+    },
+    {
+      "id": 500,
+      "title": "Remada Yates (Barra)",
+      "title_en": "Yates Row",
+      "type": "weight_reps",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "yates-row"
+    },
+    {
+      "id": 501,
+      "title": "Agachamento Zercher (Barra)",
+      "title_en": "Zercher Squat",
+      "type": "weight_reps",
+      "primary_muscle_group": "quadriceps",
+      "secondary_muscle_groups": [
+        "glutes",
+        "lower_back",
+        "adductors"
+      ],
+      "equipment": "barbell",
+      "mechanic": "compound",
+      "movement": "push",
+      "slug": "zercher-squat"
+    },
+    {
+      "id": 502,
+      "title": "Rosca Zottman (Halteres)",
+      "title_en": "Zottman Curl",
+      "type": "weight_reps",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [
+        "forearms"
+      ],
+      "equipment": "dumbbell",
+      "mechanic": "compound",
+      "movement": "pull",
+      "slug": "zottman-curl"
+    }
+  ]
+}
