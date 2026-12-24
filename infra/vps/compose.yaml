@@ -1,0 +1,90 @@
+name: amor
+
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:${SQL_TAG:?}
+    container_name: amor-db
+    restart: unless-stopped
+    env_file: db.env
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: Express
+      MSSQL_MEMORY_LIMIT_MB: ${SQL_MEMORIA_MB:-2048}
+    ports:
+      - "127.0.0.1:1433:1433"
+    volumes:
+      - mssql_data:/var/opt/mssql
+      - /var/backups/amor:/backups
+    networks: [dados]
+    stop_grace_period: 60s
+    healthcheck:
+      test: ["CMD-SHELL", "SQLCMDPASSWORD=\"$$MSSQL_SA_PASSWORD\" /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -C -b -l 3 -Q 'SELECT 1' -o /dev/null"]
+      interval: 15s
+      timeout: 5s
+      retries: 6
+      start_period: 60s
+    logging: &logs
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "5"
+
+  api:
+    image: ${API_IMAGEM:?}:${API_TAG:?}
+    container_name: amor-api
+    restart: unless-stopped
+    env_file: api.env
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
+      ASPNETCORE_FORWARDEDHEADERS_ENABLED: "true"
+    networks: [dados, borda]
+    depends_on:
+      db:
+        condition: service_healthy
+    stop_grace_period: 35s
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8080 && printf 'GET /health/ready HTTP/1.0\\r\\nHost: localhost\\r\\n\\r\\n' >&3 && head -n1 <&3 | grep -q ' 200 '"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 30s
+      start_interval: 1s
+    logging: *logs
+
+  proxy:
+    image: caddy:${CADDY_TAG:?}
+    container_name: amor-proxy
+    restart: unless-stopped
+    environment:
+      API_DOMINIO: ${API_DOMINIO:?}
+      ACME_EMAIL: ${ACME_EMAIL:?}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./caddy:/etc/caddy:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks: [borda]
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt: ["no-new-privileges:true"]
+    logging: *logs
+
+networks:
+  dados:
+  borda:
+
+volumes:
+  mssql_data:
+    external: true
+    name: amor_mssql_data
+  caddy_data:
+    external: true
+    name: amor_caddy_data
+  caddy_config:
