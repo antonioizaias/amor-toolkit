@@ -8,7 +8,11 @@ FROM (VALUES
     (5, '20261224000448-acesso-e-auditoria.sql', N'20261224000448_AddExerciseMediaAccessAndAdminAuditLogs'),
     (6, '20261224040349-pico-contracao.sql', N'20261224040349_AddPeakContraction'),
     (7, '20261224041835-dieta-quantidades.sql', N'20261224041835_AddDietAmounts'),
-    (8, '20261224045317-catalogo-exercicios.sql', N'20261224045317_ReplaceExerciseCatalog')
+    (8, '20261224045317-catalogo-exercicios.sql', N'20261224045317_ReplaceExerciseCatalog'),
+    (9, '20261224140444-superseries.sql', N'20261224140444_AddSupersets'),
+    (10, '20261224151036-remover-lembretes.sql', N'20261224151036_RemoveReminders'),
+    (11, '20261224151056-remover-dono-das-listas.sql', N'20261224151056_RemoveListOwner'),
+    (12, '20261224152714-notas-por-rotina.sql', N'20261224152714_AddRoutineExerciseNotes')
 ) AS m (Ordem, Script, MigrationId)
 LEFT JOIN [__EFMigrationsHistory] AS h ON h.MigrationId = m.MigrationId
 ORDER BY m.Ordem;
