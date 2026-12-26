@@ -18,5 +18,7 @@
     <file url="file://$PROJECT_DIR$/sql/migrations/20261224151056-remover-dono-das-listas.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
     <file url="file://$PROJECT_DIR$/sql/migrations/20261224152714-notas-por-rotina.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
     <file url="file://$PROJECT_DIR$/sql/migrations/20261224170705-indice-series-e-regras.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261226025614-observacoes-treino.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
+    <file url="file://$PROJECT_DIR$/sql/migrations/20261226040836-relacionamento-no-hub.sql" value="84c248fb-60fe-4ee3-8dd6-f0d8c1afc0a4" />
   </component>
 </project>
