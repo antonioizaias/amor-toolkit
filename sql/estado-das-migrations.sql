@@ -13,7 +13,9 @@ FROM (VALUES
     (10, '20261224151036-remover-lembretes.sql', N'20261224151036_RemoveReminders'),
     (11, '20261224151056-remover-dono-das-listas.sql', N'20261224151056_RemoveListOwner'),
     (12, '20261224152714-notas-por-rotina.sql', N'20261224152714_AddRoutineExerciseNotes'),
-    (13, '20261224170705-indice-series-e-regras.sql', N'20261224170705_AddSetIndexColumnsAndEnumChecks')
+    (13, '20261224170705-indice-series-e-regras.sql', N'20261224170705_AddSetIndexColumnsAndEnumChecks'),
+    (14, '20261226025614-observacoes-treino.sql', N'20261226025614_AddWorkoutExerciseObservations'),
+    (15, '20261226040836-relacionamento-no-hub.sql', N'20261226040836_AddRelationshipHubItem')
 ) AS m (Ordem, Script, MigrationId)
 LEFT JOIN [__EFMigrationsHistory] AS h ON h.MigrationId = m.MigrationId
 ORDER BY m.Ordem;
